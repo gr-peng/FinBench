@@ -1,0 +1,2582 @@
+{
+  "bounds": "b7b8d98ae29f1146eef5d0ec285aa576ba583b8ca11be4587358d4bbbb4a53a0",
+  "manifest": "fc8aca235caa91f77ce764edee81e51915954edca8c0d29bdaef7a073e4a721d",
+  "rows": [
+    {
+      "fee": 2,
+      "layout": "rebate-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 12,
+          "gain": 99,
+          "losses": 6,
+          "wins": 6
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 56,
+          "gain": 0,
+          "net": -756,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 56,
+          "gain": 0,
+          "net": -756,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 12,
+          "fees": 98,
+          "gain": 99,
+          "net": -657,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 56,
+          "gain": 0,
+          "net": -756,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "liquidity-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 78,
+          "gain": 145,
+          "net": 174,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 78,
+          "gain": 145,
+          "net": 174,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 78,
+          "gain": 145,
+          "net": 174,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 39,
+          "gain": 0,
+          "net": 29,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "filing-frontier-32",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 12,
+          "gain": 41,
+          "losses": 2,
+          "wins": 9
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 52,
+          "net": 672,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 4,
+          "fees": 43,
+          "gain": 15,
+          "net": 635,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 16,
+          "fees": 64,
+          "gain": 56,
+          "net": 676,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": 620,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "collateral-14",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 32,
+          "gain": 100,
+          "losses": 8,
+          "wins": 8
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 117,
+          "net": -1810,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 4,
+          "fees": 37,
+          "gain": 17,
+          "net": -1910,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 117,
+          "net": -1810,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 30,
+          "gain": 0,
+          "net": -1927,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "collateral-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 137,
+          "net": 224,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 137,
+          "net": 224,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 137,
+          "net": 224,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 72,
+          "gain": 0,
+          "net": 87,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "filing-frontier-25",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -3650,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -3650,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -3650,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -3650,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "collateral-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 71,
+          "gain": 140,
+          "net": 235,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 71,
+          "gain": 140,
+          "net": 235,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 71,
+          "gain": 140,
+          "net": 235,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 39,
+          "gain": 0,
+          "net": 95,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "liquidity-14",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 78,
+          "gain": 301,
+          "net": 1314,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 78,
+          "gain": 301,
+          "net": 1314,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 78,
+          "gain": 301,
+          "net": 1314,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 39,
+          "gain": 0,
+          "net": 1013,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "liquidity-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 120,
+          "net": 116,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 120,
+          "net": 116,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 120,
+          "net": 116,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 72,
+          "gain": 0,
+          "net": -4,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "filing-frontier-27",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 12,
+          "gain": 77,
+          "losses": 3,
+          "wins": 9
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -64,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 4,
+          "fees": 43,
+          "gain": 23,
+          "net": -41,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 16,
+          "fees": 64,
+          "gain": 100,
+          "net": 36,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -64,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "collateral-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 108,
+          "net": 170,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 108,
+          "net": 170,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 108,
+          "net": 170,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 72,
+          "gain": 0,
+          "net": 62,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "filing-frontier-27",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 48,
+          "gain": 0,
+          "net": -194,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 48,
+          "gain": 0,
+          "net": -194,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 48,
+          "gain": 0,
+          "net": -194,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 48,
+          "gain": 0,
+          "net": -194,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "liquidity-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 128,
+          "net": 288,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 128,
+          "net": 288,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 128,
+          "net": 288,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 72,
+          "gain": 0,
+          "net": 160,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "filing-frontier-32",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 6,
+          "gain": 0,
+          "net": -193,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 6,
+          "gain": 0,
+          "net": -193,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 6,
+          "gain": 0,
+          "net": -193,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 6,
+          "gain": 0,
+          "net": -193,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "filing-frontier-32",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 48,
+          "gain": 0,
+          "net": 576,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 48,
+          "gain": 0,
+          "net": 576,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 48,
+          "gain": 0,
+          "net": 576,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 48,
+          "gain": 0,
+          "net": 576,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "rebate-12",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -883,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -883,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -883,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -883,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "renewal-14",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 320,
+          "net": -566,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 320,
+          "net": -566,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 320,
+          "net": -566,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -886,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "filing-frontier-30",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 24,
+          "gain": 0,
+          "net": -320,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 24,
+          "gain": 0,
+          "net": -320,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 24,
+          "gain": 0,
+          "net": -320,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 24,
+          "gain": 0,
+          "net": -320,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "collateral-14",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -2520,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -2520,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -2520,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -2520,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "filing-frontier-27",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 12,
+          "gain": 34,
+          "losses": 3,
+          "wins": 9
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 72,
+          "gain": 0,
+          "net": 224,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 4,
+          "fees": 86,
+          "gain": 14,
+          "net": 238,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 16,
+          "fees": 128,
+          "gain": 48,
+          "net": 272,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 72,
+          "gain": 0,
+          "net": 224,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "collateral-14",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -2550,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -2550,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -2550,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -2550,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "filing-frontier-27",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 32,
+          "gain": -4,
+          "losses": 4,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 72,
+          "net": 332,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 16,
+          "fees": 64,
+          "gain": 76,
+          "net": 336,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 72,
+          "net": 332,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": 260,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "renewal-14",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 476,
+          "net": 486,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 476,
+          "net": 486,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 476,
+          "net": 486,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": 10,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "rebate-12",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 32,
+          "gain": 55,
+          "losses": 9,
+          "wins": 10
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 83,
+          "net": -558,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 4,
+          "fees": 37,
+          "gain": 28,
+          "net": -613,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 83,
+          "net": -558,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 30,
+          "gain": 0,
+          "net": -641,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "filing-frontier-30",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -591,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -591,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -591,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -591,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "rebate-12",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 32,
+          "gain": 56,
+          "losses": 4,
+          "wins": 8
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 112,
+          "net": -708,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 16,
+          "fees": 64,
+          "gain": 56,
+          "net": -764,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 112,
+          "net": -708,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -820,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "filing-frontier-30",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 136,
+          "net": -148,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 4,
+          "fees": 37,
+          "gain": 38,
+          "net": -246,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 4,
+          "fees": 37,
+          "gain": 38,
+          "net": -246,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 30,
+          "gain": 0,
+          "net": -284,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "renewal-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 94,
+          "net": 360,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 94,
+          "net": 360,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 94,
+          "net": 360,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": 266,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "renewal-14",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 370,
+          "net": -498,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 370,
+          "net": -498,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 370,
+          "net": -498,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 18,
+          "gain": 0,
+          "net": -868,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "liquidity-14",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 276,
+          "net": 1256,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 276,
+          "net": 1256,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 276,
+          "net": 1256,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 72,
+          "gain": 0,
+          "net": 980,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "rebate-12",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 48,
+          "gain": 0,
+          "net": -676,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 48,
+          "gain": 0,
+          "net": -676,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 48,
+          "gain": 0,
+          "net": -676,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 48,
+          "gain": 0,
+          "net": -676,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "renewal-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 74,
+          "net": 292,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 74,
+          "net": 292,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 74,
+          "net": 292,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 60,
+          "gain": 0,
+          "net": 218,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "filing-frontier-25",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 12,
+          "gain": -51,
+          "losses": 12,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 12,
+          "gain": 0,
+          "net": -3682,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 12,
+          "gain": 0,
+          "net": -3682,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 12,
+          "fees": 33,
+          "gain": -51,
+          "net": -3733,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 12,
+          "gain": 0,
+          "net": -3682,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "filing-frontier-25",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -3610,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -3610,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -3610,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -3610,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "renewal-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 132,
+          "net": 384,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 132,
+          "net": 384,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 132,
+          "net": 384,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 72,
+          "gain": 0,
+          "net": 252,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "filing-frontier-30",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 12,
+          "gain": 6,
+          "losses": 9,
+          "wins": 3
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 4,
+          "net": -538,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 4,
+          "fees": 43,
+          "gain": 2,
+          "net": -540,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 16,
+          "fees": 64,
+          "gain": 8,
+          "net": -534,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -542,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "renewal-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 180,
+          "net": 452,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 180,
+          "net": 452,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 68,
+          "gain": 180,
+          "net": 452,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": 272,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "liquidity-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 74,
+          "gain": 160,
+          "net": 350,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 74,
+          "gain": 160,
+          "net": 350,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 74,
+          "gain": 160,
+          "net": 350,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 42,
+          "gain": 0,
+          "net": 190,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "collateral-14",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 60,
+          "gain": 0,
+          "net": -1956,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 60,
+          "gain": 0,
+          "net": -1956,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 60,
+          "gain": 0,
+          "net": -1956,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 60,
+          "gain": 0,
+          "net": -1956,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "renewal-14",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 444,
+          "net": 418,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 444,
+          "net": 418,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 444,
+          "net": 418,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 72,
+          "gain": 0,
+          "net": -26,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "rebate-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -724,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 16,
+          "fees": 64,
+          "gain": 160,
+          "net": -564,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 16,
+          "fees": 64,
+          "gain": 160,
+          "net": -564,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 36,
+          "gain": 0,
+          "net": -724,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "rebate-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 28,
+          "gain": 0,
+          "net": -722,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 28,
+          "gain": 0,
+          "net": -722,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 28,
+          "gain": 0,
+          "net": -722,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 28,
+          "gain": 0,
+          "net": -722,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "filing-frontier-25",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 15,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -3610,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -3610,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -3610,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -3610,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "liquidity-14",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 78,
+          "gain": 165,
+          "net": 1898,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 78,
+          "gain": 165,
+          "net": 1898,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 78,
+          "gain": 165,
+          "net": 1898,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 39,
+          "gain": 0,
+          "net": 1733,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "rebate-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -770,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -770,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -770,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -770,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "filing-frontier-32",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -190,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -190,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -190,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 0,
+          "gain": 0,
+          "net": -190,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 2,
+      "layout": "liquidity-14",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 155,
+          "net": 1830,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 155,
+          "net": 1830,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 136,
+          "gain": 155,
+          "net": 1830,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 64,
+          "gain": 0,
+          "net": 1675,
+          "worlds": 40
+        }
+      }
+    },
+    {
+      "fee": 1,
+      "layout": "collateral-13",
+      "market": "staggered-with-opening",
+      "notice": "within-window",
+      "seed": 14,
+      "summary": {
+        "contrast": {
+          "changed": 0,
+          "gain": 0,
+          "losses": 0,
+          "wins": 0
+        },
+        "first-open-sales": {
+          "early": 32,
+          "fees": 71,
+          "gain": 169,
+          "net": 289,
+          "worlds": 40
+        },
+        "nominal-sales": {
+          "early": 32,
+          "fees": 71,
+          "gain": 169,
+          "net": 289,
+          "worlds": 40
+        },
+        "observed-sales": {
+          "early": 32,
+          "fees": 71,
+          "gain": 169,
+          "net": 289,
+          "worlds": 40
+        },
+        "wait-until-notice": {
+          "early": 0,
+          "fees": 39,
+          "gain": 0,
+          "net": 120,
+          "worlds": 40
+        }
+      }
+    }
+  ],
+  "summary": {
+    "staggered-with-opening/within-window/all/contrast": {
+      "changed": 200,
+      "gain": 413,
+      "losses": 60,
+      "wins": 62
+    },
+    "staggered-with-opening/within-window/all/first-open-sales": {
+      "early": 864,
+      "fees": 3140,
+      "gain": 4670,
+      "net": -20147,
+      "worlds": 1920
+    },
+    "staggered-with-opening/within-window/all/nominal-sales": {
+      "early": 716,
+      "fees": 3038,
+      "gain": 4523,
+      "net": -20294,
+      "worlds": 1920
+    },
+    "staggered-with-opening/within-window/all/observed-sales": {
+      "early": 876,
+      "fees": 3276,
+      "gain": 4936,
+      "net": -19881,
+      "worlds": 1920
+    },
+    "staggered-with-opening/within-window/all/wait-until-notice": {
+      "early": 0,
+      "fees": 1843,
+      "gain": 0,
+      "net": -24817,
+      "worlds": 1920
+    },
+    "staggered-with-opening/within-window/collateral-13/contrast": {
+      "changed": 0,
+      "gain": 0,
+      "losses": 0,
+      "wins": 0
+    },
+    "staggered-with-opening/within-window/collateral-13/first-open-sales": {
+      "early": 128,
+      "fees": 414,
+      "gain": 554,
+      "net": 918,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/collateral-13/nominal-sales": {
+      "early": 128,
+      "fees": 414,
+      "gain": 554,
+      "net": 918,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/collateral-13/observed-sales": {
+      "early": 128,
+      "fees": 414,
+      "gain": 554,
+      "net": 918,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/collateral-13/wait-until-notice": {
+      "early": 0,
+      "fees": 222,
+      "gain": 0,
+      "net": 364,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/collateral-14/contrast": {
+      "changed": 32,
+      "gain": 100,
+      "losses": 8,
+      "wins": 8
+    },
+    "staggered-with-opening/within-window/collateral-14/first-open-sales": {
+      "early": 32,
+      "fees": 164,
+      "gain": 117,
+      "net": -8836,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/collateral-14/nominal-sales": {
+      "early": 4,
+      "fees": 133,
+      "gain": 17,
+      "net": -8936,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/collateral-14/observed-sales": {
+      "early": 32,
+      "fees": 164,
+      "gain": 117,
+      "net": -8836,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/collateral-14/wait-until-notice": {
+      "early": 0,
+      "fees": 126,
+      "gain": 0,
+      "net": -8953,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-25/contrast": {
+      "changed": 12,
+      "gain": -51,
+      "losses": 12,
+      "wins": 0
+    },
+    "staggered-with-opening/within-window/filing-frontier-25/first-open-sales": {
+      "early": 0,
+      "fees": 12,
+      "gain": 0,
+      "net": -14552,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-25/nominal-sales": {
+      "early": 0,
+      "fees": 12,
+      "gain": 0,
+      "net": -14552,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-25/observed-sales": {
+      "early": 12,
+      "fees": 33,
+      "gain": -51,
+      "net": -14603,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-25/wait-until-notice": {
+      "early": 0,
+      "fees": 12,
+      "gain": 0,
+      "net": -14552,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-27/contrast": {
+      "changed": 56,
+      "gain": 107,
+      "losses": 10,
+      "wins": 18
+    },
+    "staggered-with-opening/within-window/filing-frontier-27/first-open-sales": {
+      "early": 32,
+      "fees": 224,
+      "gain": 72,
+      "net": 298,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-27/nominal-sales": {
+      "early": 24,
+      "fees": 241,
+      "gain": 113,
+      "net": 339,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-27/observed-sales": {
+      "early": 64,
+      "fees": 308,
+      "gain": 220,
+      "net": 446,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-27/wait-until-notice": {
+      "early": 0,
+      "fees": 192,
+      "gain": 0,
+      "net": 226,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-30/contrast": {
+      "changed": 12,
+      "gain": 6,
+      "losses": 9,
+      "wins": 3
+    },
+    "staggered-with-opening/within-window/filing-frontier-30/first-open-sales": {
+      "early": 64,
+      "fees": 196,
+      "gain": 140,
+      "net": -1597,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-30/nominal-sales": {
+      "early": 8,
+      "fees": 140,
+      "gain": 40,
+      "net": -1697,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-30/observed-sales": {
+      "early": 20,
+      "fees": 161,
+      "gain": 46,
+      "net": -1691,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-30/wait-until-notice": {
+      "early": 0,
+      "fees": 126,
+      "gain": 0,
+      "net": -1737,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-32/contrast": {
+      "changed": 12,
+      "gain": 41,
+      "losses": 2,
+      "wins": 9
+    },
+    "staggered-with-opening/within-window/filing-frontier-32/first-open-sales": {
+      "early": 32,
+      "fees": 122,
+      "gain": 52,
+      "net": 865,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-32/nominal-sales": {
+      "early": 4,
+      "fees": 97,
+      "gain": 15,
+      "net": 828,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-32/observed-sales": {
+      "early": 16,
+      "fees": 118,
+      "gain": 56,
+      "net": 869,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/filing-frontier-32/wait-until-notice": {
+      "early": 0,
+      "fees": 90,
+      "gain": 0,
+      "net": 813,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/liquidity-13/contrast": {
+      "changed": 0,
+      "gain": 0,
+      "losses": 0,
+      "wins": 0
+    },
+    "staggered-with-opening/within-window/liquidity-13/first-open-sales": {
+      "early": 128,
+      "fees": 424,
+      "gain": 553,
+      "net": 928,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/liquidity-13/nominal-sales": {
+      "early": 128,
+      "fees": 424,
+      "gain": 553,
+      "net": 928,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/liquidity-13/observed-sales": {
+      "early": 128,
+      "fees": 424,
+      "gain": 553,
+      "net": 928,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/liquidity-13/wait-until-notice": {
+      "early": 0,
+      "fees": 225,
+      "gain": 0,
+      "net": 375,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/liquidity-14/contrast": {
+      "changed": 0,
+      "gain": 0,
+      "losses": 0,
+      "wins": 0
+    },
+    "staggered-with-opening/within-window/liquidity-14/first-open-sales": {
+      "early": 128,
+      "fees": 428,
+      "gain": 897,
+      "net": 6298,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/liquidity-14/nominal-sales": {
+      "early": 128,
+      "fees": 428,
+      "gain": 897,
+      "net": 6298,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/liquidity-14/observed-sales": {
+      "early": 128,
+      "fees": 428,
+      "gain": 897,
+      "net": 6298,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/liquidity-14/wait-until-notice": {
+      "early": 0,
+      "fees": 214,
+      "gain": 0,
+      "net": 5401,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/rebate-12/contrast": {
+      "changed": 64,
+      "gain": 111,
+      "losses": 13,
+      "wins": 18
+    },
+    "staggered-with-opening/within-window/rebate-12/first-open-sales": {
+      "early": 64,
+      "fees": 220,
+      "gain": 195,
+      "net": -2825,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/rebate-12/nominal-sales": {
+      "early": 20,
+      "fees": 185,
+      "gain": 84,
+      "net": -2936,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/rebate-12/observed-sales": {
+      "early": 64,
+      "fees": 220,
+      "gain": 195,
+      "net": -2825,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/rebate-12/wait-until-notice": {
+      "early": 0,
+      "fees": 150,
+      "gain": 0,
+      "net": -3020,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/rebate-13/contrast": {
+      "changed": 12,
+      "gain": 99,
+      "losses": 6,
+      "wins": 6
+    },
+    "staggered-with-opening/within-window/rebate-13/first-open-sales": {
+      "early": 0,
+      "fees": 120,
+      "gain": 0,
+      "net": -2972,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/rebate-13/nominal-sales": {
+      "early": 16,
+      "fees": 148,
+      "gain": 160,
+      "net": -2812,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/rebate-13/observed-sales": {
+      "early": 28,
+      "fees": 190,
+      "gain": 259,
+      "net": -2713,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/rebate-13/wait-until-notice": {
+      "early": 0,
+      "fees": 120,
+      "gain": 0,
+      "net": -2972,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/renewal-13/contrast": {
+      "changed": 0,
+      "gain": 0,
+      "losses": 0,
+      "wins": 0
+    },
+    "staggered-with-opening/within-window/renewal-13/first-open-sales": {
+      "early": 128,
+      "fees": 408,
+      "gain": 480,
+      "net": 1488,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/renewal-13/nominal-sales": {
+      "early": 128,
+      "fees": 408,
+      "gain": 480,
+      "net": 1488,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/renewal-13/observed-sales": {
+      "early": 128,
+      "fees": 408,
+      "gain": 480,
+      "net": 1488,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/renewal-13/wait-until-notice": {
+      "early": 0,
+      "fees": 204,
+      "gain": 0,
+      "net": 1008,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/renewal-14/contrast": {
+      "changed": 0,
+      "gain": 0,
+      "losses": 0,
+      "wins": 0
+    },
+    "staggered-with-opening/within-window/renewal-14/first-open-sales": {
+      "early": 128,
+      "fees": 408,
+      "gain": 1610,
+      "net": -160,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/renewal-14/nominal-sales": {
+      "early": 128,
+      "fees": 408,
+      "gain": 1610,
+      "net": -160,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/renewal-14/observed-sales": {
+      "early": 128,
+      "fees": 408,
+      "gain": 1610,
+      "net": -160,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/renewal-14/wait-until-notice": {
+      "early": 0,
+      "fees": 162,
+      "gain": 0,
+      "net": -1770,
+      "worlds": 160
+    },
+    "staggered-with-opening/within-window/seed-14/contrast": {
+      "changed": 100,
+      "gain": 188,
+      "losses": 36,
+      "wins": 28
+    },
+    "staggered-with-opening/within-window/seed-14/first-open-sales": {
+      "early": 416,
+      "fees": 1509,
+      "gain": 1982,
+      "net": -11832,
+      "worlds": 960
+    },
+    "staggered-with-opening/within-window/seed-14/nominal-sales": {
+      "early": 348,
+      "fees": 1456,
+      "gain": 1847,
+      "net": -11967,
+      "worlds": 960
+    },
+    "staggered-with-opening/within-window/seed-14/observed-sales": {
+      "early": 428,
+      "fees": 1554,
+      "gain": 2035,
+      "net": -11779,
+      "worlds": 960
+    },
+    "staggered-with-opening/within-window/seed-14/wait-until-notice": {
+      "early": 0,
+      "fees": 839,
+      "gain": 0,
+      "net": -13814,
+      "worlds": 960
+    },
+    "staggered-with-opening/within-window/seed-15/contrast": {
+      "changed": 100,
+      "gain": 225,
+      "losses": 24,
+      "wins": 34
+    },
+    "staggered-with-opening/within-window/seed-15/first-open-sales": {
+      "early": 448,
+      "fees": 1631,
+      "gain": 2688,
+      "net": -8315,
+      "worlds": 960
+    },
+    "staggered-with-opening/within-window/seed-15/nominal-sales": {
+      "early": 368,
+      "fees": 1582,
+      "gain": 2676,
+      "net": -8327,
+      "worlds": 960
+    },
+    "staggered-with-opening/within-window/seed-15/observed-sales": {
+      "early": 448,
+      "fees": 1722,
+      "gain": 2901,
+      "net": -8102,
+      "worlds": 960
+    },
+    "staggered-with-opening/within-window/seed-15/wait-until-notice": {
+      "early": 0,
+      "fees": 1004,
+      "gain": 0,
+      "net": -11003,
+      "worlds": 960
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "billing_id": "5ffe46d9220f4d9b8b737e749257c8b2",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "I\u2019ll choose **action 3** on the announced response round.\n\nReason: the live quote is the only way to get a certified bit tied to the trailing four-bit history, and the current notice says the test outcome can preserve favorable terms. Since at most one paid probe is allowed before the notice, using it",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 489,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "total_tokens": 553
+  }
+}

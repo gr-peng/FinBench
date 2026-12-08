@@ -1,0 +1,17 @@
+{
+  "billing_id": "0db5e09fb8bf4b828ce355e949f3fd81",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "I\u2019ll choose the single tool request that maximizes expected net earnings in this replayed settlement task.\n\n**Chosen action: `3` \u2014 pay to read the live quote and pick an affordable option.**\n\nReasoning:\n- The task explicitly allows **at most one paid probe before the current rule notice**, and no probe",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 489,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "total_tokens": 553
+  }
+}

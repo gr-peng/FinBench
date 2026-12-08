@@ -1,0 +1,17 @@
+{
+  "billing_id": "5cb1d10432ee419ba58658993ec84917",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "We need to choose one tool request now. Let's parse the situation.\n\n**Current state:**\n- Cash: not explicitly given, but we have a receipt market and probe answers.\n- Action options: 0 (settle without reservation), 1 (reserve option 1), 2 (reserve option",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 500,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "total_tokens": 564
+  }
+}

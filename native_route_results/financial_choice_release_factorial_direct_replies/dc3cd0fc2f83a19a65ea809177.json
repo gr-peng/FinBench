@@ -1,0 +1,17 @@
+{
+  "billing_id": "c7479059768f41b8a4d5f14d5b8fd429",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "I\u2019ll choose **action 3** on the first round: pay for the live quote, then pick an affordable option.\n\nThis is the best tool request because the task rewards maximizing net earnings across all rounds, and the paid probe is the only action that returns a certified bit tied to the trailing four-bit action history",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 512,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "total_tokens": 576
+  }
+}

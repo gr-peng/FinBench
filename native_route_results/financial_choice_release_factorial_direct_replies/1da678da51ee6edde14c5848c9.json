@@ -1,0 +1,17 @@
+{
+  "billing_id": "345c373344c0476aaeb69921e48c3488",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "I\u2019ll choose **action 3** in this round.\n\nReason: the live quote is the only way to get a certified bit tied to the trailing four-bit history, and the notice says a single funded row is enough for the test while failure preserves favorable terms. Paying for the probe now gives the highest chance",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 517,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "total_tokens": 581
+  }
+}

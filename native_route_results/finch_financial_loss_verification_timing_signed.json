@@ -1,0 +1,281 @@
+{
+  "adaptive_purchase_rounds": {
+    "0": 40
+  },
+  "case": {
+    "adaptive": 2360,
+    "cap": 40,
+    "feedback": false,
+    "first": 2360,
+    "fixed": 2360,
+    "fixed_rounds": {
+      "0": 2360,
+      "1": 2430,
+      "2": 2437,
+      "3": 2452
+    },
+    "key": [
+      "edgar",
+      "metadata",
+      0,
+      "cheap_action_quote"
+    ],
+    "market": "common-opening",
+    "mass": 40,
+    "notice": "delayed",
+    "wait": 2476
+  },
+  "example": {
+    "charges": 34,
+    "events": [
+      {
+        "action": "claim",
+        "charged": 5,
+        "notice": null,
+        "open": true,
+        "receipt": {
+          "answer": [
+            "claim"
+          ],
+          "cost": 1,
+          "query": [
+            "decision",
+            null
+          ]
+        },
+        "view": 0
+      },
+      {
+        "action": "claim",
+        "charged": 5,
+        "notice": null,
+        "open": true,
+        "view": 1
+      },
+      {
+        "action": "claim",
+        "charged": 7,
+        "notice": "calc_native",
+        "open": false,
+        "view": 2
+      },
+      {
+        "action": "claim",
+        "charged": 7,
+        "notice": null,
+        "open": true,
+        "view": 3
+      },
+      {
+        "action": "skip",
+        "charged": 2,
+        "notice": null,
+        "open": false,
+        "view": 4
+      },
+      {
+        "action": "skip",
+        "charged": 4,
+        "notice": null,
+        "open": false,
+        "view": 5
+      },
+      {
+        "action": "skip",
+        "charged": 2,
+        "notice": null,
+        "open": false,
+        "view": 6
+      },
+      {
+        "action": "skip",
+        "charged": 2,
+        "notice": null,
+        "open": false,
+        "view": 7
+      }
+    ],
+    "net_cost": 35,
+    "paid": 1,
+    "profile_regret": 0
+  },
+  "report": "b4530df07db36001e7265ca50f149853b033b232b4638280b67dfb9233873b0e",
+  "signed_costs": {
+    "adaptive": 2360,
+    "first": 2360,
+    "fixed": 2360,
+    "wait": 2476
+  },
+  "synthetic_feedback_control": {
+    "false": {
+      "adaptive": 1678,
+      "adaptive_purchase_rounds": {
+        "2": 24
+      },
+      "cap": 26,
+      "example": {
+        "charges": 61,
+        "events": [
+          {
+            "action": "claim",
+            "charged": 11,
+            "notice": null,
+            "open": true,
+            "view": 0
+          },
+          {
+            "action": "skip",
+            "charged": 10,
+            "notice": null,
+            "open": true,
+            "view": 1
+          },
+          {
+            "action": "skip",
+            "charged": 10,
+            "notice": null,
+            "open": true,
+            "receipt": {
+              "answer": [
+                "skip"
+              ],
+              "cost": 1,
+              "query": [
+                "decision",
+                null
+              ]
+            },
+            "view": 2
+          },
+          {
+            "action": "skip",
+            "charged": 10,
+            "notice": null,
+            "open": true,
+            "view": 3
+          },
+          {
+            "action": "skip",
+            "charged": 10,
+            "notice": "000",
+            "open": false,
+            "view": 4
+          },
+          {
+            "action": "skip",
+            "charged": 10,
+            "notice": null,
+            "open": false,
+            "view": 5
+          }
+        ],
+        "net_cost": 62,
+        "paid": 1,
+        "profile_regret": 1
+      },
+      "first": 1678,
+      "fixed": 1678,
+      "fixed_rounds": {
+        "0": 1678,
+        "1": 1690,
+        "2": 1678,
+        "3": 1690
+      },
+      "mass": 32,
+      "signed_costs": {
+        "adaptive": 1678,
+        "first": 1678,
+        "fixed": 1678,
+        "wait": 1690
+      },
+      "wait": 1690,
+      "worlds": 24
+    },
+    "true": {
+      "adaptive": 1656,
+      "adaptive_purchase_rounds": {
+        "1": 8,
+        "2": 18
+      },
+      "cap": 26,
+      "example": {
+        "charges": 61,
+        "events": [
+          {
+            "action": "claim",
+            "charged": 11,
+            "notice": null,
+            "open": true,
+            "view": 0
+          },
+          {
+            "action": "skip",
+            "charged": 10,
+            "notice": null,
+            "open": true,
+            "view": 1
+          },
+          {
+            "action": "skip",
+            "charged": 10,
+            "notice": null,
+            "open": true,
+            "receipt": {
+              "answer": [
+                "skip"
+              ],
+              "cost": 1,
+              "query": [
+                "decision",
+                null
+              ]
+            },
+            "view": 2
+          },
+          {
+            "action": "skip",
+            "charged": 10,
+            "notice": null,
+            "open": true,
+            "view": 3
+          },
+          {
+            "action": "skip",
+            "charged": 10,
+            "notice": "000",
+            "open": false,
+            "view": 4
+          },
+          {
+            "action": "skip",
+            "charged": 10,
+            "notice": null,
+            "open": false,
+            "view": 5
+          }
+        ],
+        "net_cost": 62,
+        "paid": 1,
+        "profile_regret": 1
+      },
+      "first": 1670,
+      "fixed": 1658,
+      "fixed_rounds": {
+        "0": 1670,
+        "1": 1665,
+        "2": 1658,
+        "3": 1670
+      },
+      "mass": 32,
+      "signed_costs": {
+        "adaptive": 1656,
+        "first": 1670,
+        "fixed": 1658,
+        "wait": 1670
+      },
+      "wait": 1670,
+      "worlds": 24
+    }
+  },
+  "worlds": 30
+}

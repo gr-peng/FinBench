@@ -1,0 +1,17 @@
+{
+  "billing_id": "42842089d3804a1cbfc3575eb13fb314",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "Let me work through this settlement task carefully.\n\n## Understanding the Setup\n\n**Actions:**\n- 0: attempt settlement without reservation\n- 1: reserve option one\n- 2: reserve option two\n- 3: pay to read live quote, pick affordable option (sets marked bit)\n- 4",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 494,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "total_tokens": 558
+  }
+}

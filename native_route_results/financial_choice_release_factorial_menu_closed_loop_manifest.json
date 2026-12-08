@@ -1,0 +1,15 @@
+{
+  "adoption_result": "65a3277f99a2fa5fcb606398bd710b7c98e7092c5126f6113f4569c4ec6b155a",
+  "captures": [
+    "73e1413bbc0c59bb12846d496a83d6ac4f0b65848625e785facedc7551df3200",
+    "413a6ee4e19ca6c71fe3e485aac7882d6a545fddfb40453f712d1d185163b3d6"
+  ],
+  "nonresponsive": "retain the original valid trade if advice yields an invalid reply or a receipt request",
+  "policies": [
+    "early-model",
+    "menu-diff-with-recommendation",
+    "early-delegate"
+  ],
+  "rule": "when the guard recommends a newly authorized action, advise Flash once",
+  "snapshots": "3571bad7e5f24dd76f434d7864a5f360d8ae87cdf7b3d475bc6d649a023ed1e6"
+}

@@ -1,0 +1,54 @@
+{
+  "source": "4efb87321891f2c98386b9bb199f233b6245dd95c43d7d4992e012e247b6d1e4",
+  "summary": {
+    "mixed-rollout": {
+      "early_purchases": 0,
+      "episodes": 192,
+      "rights": {}
+    },
+    "observed-sales": {
+      "early_purchases": 20,
+      "episodes": 192,
+      "rights": {
+        "all": {
+          "chose_new": 2,
+          "expanded": 34,
+          "history_requires_receipt": 6,
+          "trades": 332
+        },
+        "later": {
+          "chose_new": 1,
+          "expanded": 32,
+          "history_requires_receipt": 6,
+          "trades": 312
+        },
+        "receipt-round": {
+          "chose_new": 1,
+          "expanded": 2,
+          "trades": 20
+        },
+        "staggered": {
+          "chose_new": 0,
+          "expanded": 13,
+          "trades": 166
+        },
+        "staggered-with-opening": {
+          "chose_new": 2,
+          "expanded": 21,
+          "history_requires_receipt": 6,
+          "trades": 166
+        }
+      }
+    },
+    "reference-rollout": {
+      "early_purchases": 0,
+      "episodes": 192,
+      "rights": {}
+    },
+    "wait-until-notice": {
+      "early_purchases": 0,
+      "episodes": 192,
+      "rights": {}
+    }
+  }
+}

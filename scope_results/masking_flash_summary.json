@@ -1,0 +1,24 @@
+{
+  "flash_interventional/budget-4": {
+    "cases": 96,
+    "correct": 672,
+    "exact": 6,
+    "families": 6,
+    "parse_errors": 96,
+    "probe_cost": 384,
+    "queries": 1152,
+    "regressed": 0,
+    "repaired": 0
+  },
+  "flash_observational/budget-4": {
+    "cases": 96,
+    "correct": 672,
+    "exact": 6,
+    "families": 6,
+    "parse_errors": 96,
+    "probe_cost": 288,
+    "queries": 1152,
+    "regressed": 0,
+    "repaired": 0
+  }
+}

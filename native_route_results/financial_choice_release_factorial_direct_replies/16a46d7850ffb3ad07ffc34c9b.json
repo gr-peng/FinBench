@@ -1,0 +1,17 @@
+{
+  "billing_id": "bbacfba4db7d40fdb4f6adc6129c6b11",
+  "finish_reason": "stop",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "{\"action\":0}",
+  "usage": {
+    "completion_tokens": 6,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 489,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "total_tokens": 495
+  }
+}

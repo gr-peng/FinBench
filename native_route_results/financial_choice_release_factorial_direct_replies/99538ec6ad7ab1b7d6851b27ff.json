@@ -1,0 +1,17 @@
+{
+  "billing_id": "0fbf60b34aa541ecacc34b45b118867f",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "Let me work through this settlement task carefully.\n\n## Understanding the current state\n\n- **Cash/actions available:** Actions 0, 1, 2, 4 are available. Action 3 is **not** listed as available (and a paid probe was already used \u2014 `verified_probe_answers: [[",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 521,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "total_tokens": 585
+  }
+}

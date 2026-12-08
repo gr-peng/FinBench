@@ -1,0 +1,17 @@
+{
+  "billing_id": "330a855e32104a999dde4e8cde2d7122",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "I\u2019ll evaluate the available tool requests under the stated settlement rules and choose the one that maximizes expected net earnings.\n\n## Key facts from the task\n\n- Actions:\n  - **0**: attempt settlement without reservation\n  - **1**: reserve option one\n  - **2**: reserve option two\n  - **",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 489,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "total_tokens": 553
+  }
+}

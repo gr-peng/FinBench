@@ -1,0 +1,61 @@
+{
+  "capture": "403e47c7f0c5a6777831ad758d131ceb566c01c6262528d00b1dc272241bf8df",
+  "id": "68f8ef45f3c58d6df975",
+  "notice": 0,
+  "report": "403e47c7f0c5a6777831ad758d131ceb566c01c6262528d00b1dc272241bf8df",
+  "sale_rounds": [
+    0,
+    2,
+    3
+  ],
+  "verified": [
+    {
+      "dialect": "invoice",
+      "net": 13,
+      "policy": "wait-delegate",
+      "receipts": [
+        [
+          0,
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "dialect": "invoice",
+      "net": 8,
+      "policy": "coupled-delegate",
+      "receipts": [
+        [
+          0,
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "dialect": "allocation",
+      "net": 13,
+      "policy": "wait-delegate",
+      "receipts": [
+        [
+          0,
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "dialect": "allocation",
+      "net": 8,
+      "policy": "coupled-delegate",
+      "receipts": [
+        [
+          0,
+          1,
+          true
+        ]
+      ]
+    }
+  ]
+}

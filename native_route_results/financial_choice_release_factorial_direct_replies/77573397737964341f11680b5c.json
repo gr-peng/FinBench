@@ -1,0 +1,17 @@
+{
+  "billing_id": "be72eb00193f4f35930cdae19eec25e9",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "I\u2019ll choose **action 3: pay to read the live quote and pick an affordable option** on the first round.\n\nThis is the best tool request because the task is a replayed settlement where quotes react to the four-bit action history and only action 3 sets a marked bit. Paying for the live",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 485,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "total_tokens": 549
+  }
+}

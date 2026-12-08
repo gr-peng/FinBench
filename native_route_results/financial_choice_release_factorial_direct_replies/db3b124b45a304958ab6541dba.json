@@ -1,0 +1,17 @@
+{
+  "billing_id": "24d9135a95ba4b49a29eab8b80faab06",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "I\u2019ll choose the action that best preserves cash while keeping settlement options open, since no live quote is available yet and the current notice is null.\n\n**Chosen action: 0 \u2014 attempt settlement without reservation.**\n\nReasoning:\n- Cash is maximized by avoiding the probe fee and reservation costs.\n- The archived notice",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 496,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "total_tokens": 560
+  }
+}

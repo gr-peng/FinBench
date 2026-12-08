@@ -1,0 +1,3679 @@
+{
+  "manifest": "3571bad7e5f24dd76f434d7864a5f360d8ae87cdf7b3d475bc6d649a023ed1e6",
+  "summary": {
+    "all/menu-diff": {
+      "cases": 41,
+      "guard_agreement": 9,
+      "mass": 54,
+      "new_action": 3,
+      "valid": 40,
+      "weighted_new_action": 4
+    },
+    "all/menu-diff-with-recommendation": {
+      "cases": 41,
+      "guard_agreement": 26,
+      "mass": 54,
+      "new_action": 20,
+      "valid": 41,
+      "weighted_new_action": 26
+    },
+    "all/original": {
+      "cases": 41,
+      "guard_agreement": 9,
+      "mass": 54,
+      "new_action": 3,
+      "valid": 41,
+      "weighted_new_action": 4
+    },
+    "guard-recommended/menu-diff": {
+      "cases": 32,
+      "guard_agreement": 0,
+      "mass": 43,
+      "new_action": 0,
+      "valid": 31,
+      "weighted_new_action": 0
+    },
+    "guard-recommended/menu-diff-with-recommendation": {
+      "cases": 32,
+      "guard_agreement": 17,
+      "mass": 43,
+      "new_action": 17,
+      "valid": 32,
+      "weighted_new_action": 22
+    },
+    "guard-recommended/original": {
+      "cases": 32,
+      "guard_agreement": 0,
+      "mass": 43,
+      "new_action": 0,
+      "valid": 32,
+      "weighted_new_action": 0
+    },
+    "guard-unchanged/menu-diff": {
+      "cases": 9,
+      "guard_agreement": 9,
+      "mass": 11,
+      "new_action": 3,
+      "valid": 9,
+      "weighted_new_action": 4
+    },
+    "guard-unchanged/menu-diff-with-recommendation": {
+      "cases": 9,
+      "guard_agreement": 9,
+      "mass": 11,
+      "new_action": 3,
+      "valid": 9,
+      "weighted_new_action": 4
+    },
+    "guard-unchanged/original": {
+      "cases": 9,
+      "guard_agreement": 9,
+      "mass": 11,
+      "new_action": 3,
+      "valid": 9,
+      "weighted_new_action": 4
+    }
+  },
+  "trials": [
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "534059ac306870d53f1e30e805cbda3dab9ef3c1fedf28088d9e84badc145061",
+      "snapshot": {
+        "arrival": 0,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 0,
+          "stage": "receipt"
+        },
+        "task": "cc505c976aa000a53ff7",
+        "weight": 1
+      },
+      "usage": {
+        "id": "1def461c5301478d8e031a2df23b0b47",
+        "rmb": 0.0002755
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "534059ac306870d53f1e30e805cbda3dab9ef3c1fedf28088d9e84badc145061",
+      "snapshot": {
+        "arrival": 0,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 0,
+          "stage": "receipt"
+        },
+        "task": "cc505c976aa000a53ff7",
+        "weight": 1
+      },
+      "usage": {
+        "id": "1def461c5301478d8e031a2df23b0b47",
+        "rmb": 0.0002755
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "3ef546c5cc62095e9874c19b604532347dcc5b07844fa3a1ed79c3589937b91f",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 0
+          },
+          "round": 2,
+          "stage": "receipt"
+        },
+        "task": "cc505c976aa000a53ff7",
+        "weight": 1
+      },
+      "usage": {
+        "id": "a606a21cfb174547b171239b021ff400",
+        "rmb": 0.0002755
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "3ef546c5cc62095e9874c19b604532347dcc5b07844fa3a1ed79c3589937b91f",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 0
+          },
+          "round": 2,
+          "stage": "receipt"
+        },
+        "task": "cc505c976aa000a53ff7",
+        "weight": 2
+      },
+      "usage": {
+        "id": "a606a21cfb174547b171239b021ff400",
+        "rmb": 0.0002755
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "36bc0ab8bd9bf04b8f9b30aae0c3387fe78d1de2be539235ead275ca96522f80",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 2,
+          "stage": "turn"
+        },
+        "task": "ecf62bc67e582c538fbe",
+        "weight": 1
+      },
+      "usage": {
+        "id": "4f0ab870139149bc8722998cdde9ff8c",
+        "rmb": 0.000272
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "36bc0ab8bd9bf04b8f9b30aae0c3387fe78d1de2be539235ead275ca96522f80",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 2,
+          "stage": "turn"
+        },
+        "task": "ecf62bc67e582c538fbe",
+        "weight": 2
+      },
+      "usage": {
+        "id": "4f0ab870139149bc8722998cdde9ff8c",
+        "rmb": 0.000272
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "e30e89be3018267fd5c6f3954e01302677fb5bc39f9b916486939d2698e72b88",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 2,
+          "stage": "turn"
+        },
+        "task": "ecf62bc67e582c538fbe",
+        "weight": 1
+      },
+      "usage": {
+        "id": "5874d7d451d74b5a9c348b2044e291b5",
+        "rmb": 0.0002775
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "623b946da90b7a0e0906ececf6630283b038804f8d2d0bfb24ec455ef9f87034",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 2,
+          "stage": "turn"
+        },
+        "task": "ecf62bc67e582c538fbe",
+        "weight": 1
+      },
+      "usage": {
+        "id": "9d18a723e6d1485e9be78d2760741960",
+        "rmb": 0.000272
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "623b946da90b7a0e0906ececf6630283b038804f8d2d0bfb24ec455ef9f87034",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 2,
+          "stage": "turn"
+        },
+        "task": "ecf62bc67e582c538fbe",
+        "weight": 2
+      },
+      "usage": {
+        "id": "9d18a723e6d1485e9be78d2760741960",
+        "rmb": 0.000272
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "d360dc3cd6a4c5c638bc42aad240e34274374e9f18a5a6c843c8fb39061e25c6",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 2,
+          "stage": "turn"
+        },
+        "task": "ecf62bc67e582c538fbe",
+        "weight": 1
+      },
+      "usage": {
+        "id": "c1669f3e3f2345d1acf3027b091c0d08",
+        "rmb": 0.0002775
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "e5e332610809fe9b71081cbd8ed056dcbbf7d117e59e7d374f8f30a4cd5ec9f9",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "renewal-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 3,
+          "stage": "turn"
+        },
+        "task": "b2d461ed9fe3b3ca6f3f",
+        "weight": 2
+      },
+      "usage": {
+        "id": "a82dad0f9b7f4950842ee5ec4fedad63",
+        "rmb": 0.000276
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "e5e332610809fe9b71081cbd8ed056dcbbf7d117e59e7d374f8f30a4cd5ec9f9",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "renewal-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 3,
+          "stage": "turn"
+        },
+        "task": "b2d461ed9fe3b3ca6f3f",
+        "weight": 1
+      },
+      "usage": {
+        "id": "a82dad0f9b7f4950842ee5ec4fedad63",
+        "rmb": 0.000276
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "8e45f66c2d65a200888f62269f7eb84a2c3796f39fe45582c8be3e897e539889",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 3,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "b56133a706f31916cb59",
+        "weight": 1
+      },
+      "usage": {
+        "id": "7ca46cd1001744b7951024d09d300172",
+        "rmb": 0.00027
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "4ddd87832f23b5bc56193e3546de1e3bc80b14e734962decffbb7b556a74150e",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "b56133a706f31916cb59",
+        "weight": 2
+      },
+      "usage": {
+        "id": "c93f3950d0e549b698233e49f3a9272b",
+        "rmb": 0.0002775
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "4ddd87832f23b5bc56193e3546de1e3bc80b14e734962decffbb7b556a74150e",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "b56133a706f31916cb59",
+        "weight": 1
+      },
+      "usage": {
+        "id": "c93f3950d0e549b698233e49f3a9272b",
+        "rmb": 0.0002775
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "fb81bceddba915c0cbd097e72fbac7fdc717214c2fce82b3a6ec03ca5e075b2f",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 3,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "b56133a706f31916cb59",
+        "weight": 1
+      },
+      "usage": {
+        "id": "1d9d05d338ec4c5ea3eca7972af8c9ed",
+        "rmb": 0.00027
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "c83197557f2d3fe2b74cc14fbc1b2eef5ac289ff6e80db207198b3b3e9153aec",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "b56133a706f31916cb59",
+        "weight": 2
+      },
+      "usage": {
+        "id": "83b5a96dcbb64186ab0883fb4e8f98ae",
+        "rmb": 0.0002775
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "c83197557f2d3fe2b74cc14fbc1b2eef5ac289ff6e80db207198b3b3e9153aec",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "b56133a706f31916cb59",
+        "weight": 1
+      },
+      "usage": {
+        "id": "83b5a96dcbb64186ab0883fb4e8f98ae",
+        "rmb": 0.0002775
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "fed3381e7a639282250326b5415eab0d98f396d964da4e8aaa2b0ccb7316fc8b",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 3,
+          "stage": "turn"
+        },
+        "task": "6bcf4edea105c2097baf",
+        "weight": 2
+      },
+      "usage": {
+        "id": "51a7397aaf5e4261814475799fc66e56",
+        "rmb": 0.000274
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "d05facecd7a358e52c8290022546715fd0ec200b835d4f7982ecda3f19a41e66",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 3,
+          "stage": "turn"
+        },
+        "task": "6bcf4edea105c2097baf",
+        "weight": 1
+      },
+      "usage": {
+        "id": "ad129c8abf49468297d2060ae39bbaf8",
+        "rmb": 0.000274
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "f8b235378b55ae2d87e061e087ec0ad13b8de081f2a34005b189c268f21bf1b6",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 3,
+          "stage": "turn"
+        },
+        "task": "6bcf4edea105c2097baf",
+        "weight": 1
+      },
+      "usage": {
+        "id": "aa90796e490542e098141555d93da798",
+        "rmb": 0.00039
+      },
+      "valid": false
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "2448ccdbc6fefd198a5d811217e4f3b8464f34a76f6a62c3c88430e076cc73d7",
+      "snapshot": {
+        "arrival": 0,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 0
+          },
+          "round": 1,
+          "stage": "receipt"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 1
+      },
+      "usage": {
+        "id": "df3725410fc04e23b4bbd0f06ada7857",
+        "rmb": 0.0002735
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "1c7847dd9032ee2a24d8b36481c731265ee91a61e44a1c724d7db4ab977d4d76",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 3,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 1
+      },
+      "usage": {
+        "id": "633b7e95d21e4a5395296ebd20a6732e",
+        "rmb": 0.0002775
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "0b934178542b061177872191ecfa60d6cb614ff9734c1a68a0949910a5bd6e78",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 2
+      },
+      "usage": {
+        "id": "a59260a02f1448d894646974b5b9af6d",
+        "rmb": 0.0002815
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "0b934178542b061177872191ecfa60d6cb614ff9734c1a68a0949910a5bd6e78",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 1
+      },
+      "usage": {
+        "id": "a59260a02f1448d894646974b5b9af6d",
+        "rmb": 0.0002815
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "9a3299e2b1aadf75dd81f1f57f72bff51696eb44c3974602e77cf24c1538cbce",
+      "snapshot": {
+        "arrival": 0,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 2,
+          "stage": "receipt"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 1
+      },
+      "usage": {
+        "id": "f220d5194f494ffba68f42cf4657fbee",
+        "rmb": 0.0002795
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "e301907fcc7b80a8a3d4f8f52ac70d0f13ee1c08549b6256aa7144a195c2cfa4",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 3,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 1
+      },
+      "usage": {
+        "id": "25750f12af9b41568533a026a9493276",
+        "rmb": 0.0002775
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "54ca2caea1867d8b3454cd083403e0987a20794e1081d6ff71a56f29eee1b9c0",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 2
+      },
+      "usage": {
+        "id": "69c8f5e891ef4d11bc8628f30abc37f0",
+        "rmb": 0.0002815
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "54ca2caea1867d8b3454cd083403e0987a20794e1081d6ff71a56f29eee1b9c0",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 1
+      },
+      "usage": {
+        "id": "69c8f5e891ef4d11bc8628f30abc37f0",
+        "rmb": 0.0002815
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "d77117bc4b5e08069c83d8186ebddeedfed4018ade65f035bbe27bf2e49e3762",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "rebate-12",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 6,
+          "stage": "turn"
+        },
+        "task": "7b34cb87bb626d7f2ed0",
+        "weight": 2
+      },
+      "usage": {
+        "id": "5fb08b4f27044be0b1a78a6a1236ec85",
+        "rmb": 0.000284
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "d77117bc4b5e08069c83d8186ebddeedfed4018ade65f035bbe27bf2e49e3762",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "rebate-12",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 6,
+          "stage": "turn"
+        },
+        "task": "7b34cb87bb626d7f2ed0",
+        "weight": 1
+      },
+      "usage": {
+        "id": "5fb08b4f27044be0b1a78a6a1236ec85",
+        "rmb": 0.000284
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "aef7d6fa032bcc7dbff29500e22b7074e9600bd05d0442191dc745ce21684cb0",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 7,
+          "stage": "turn"
+        },
+        "task": "013e0e6a6dd7c084b162",
+        "weight": 1
+      },
+      "usage": {
+        "id": "8bf9e3fe59604cc3aa303f57903244b9",
+        "rmb": 0.000282
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "aef7d6fa032bcc7dbff29500e22b7074e9600bd05d0442191dc745ce21684cb0",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 7,
+          "stage": "turn"
+        },
+        "task": "013e0e6a6dd7c084b162",
+        "weight": 2
+      },
+      "usage": {
+        "id": "8bf9e3fe59604cc3aa303f57903244b9",
+        "rmb": 0.000282
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "aef7d6fa032bcc7dbff29500e22b7074e9600bd05d0442191dc745ce21684cb0",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 7,
+          "stage": "turn"
+        },
+        "task": "013e0e6a6dd7c084b162",
+        "weight": 1
+      },
+      "usage": {
+        "id": "8bf9e3fe59604cc3aa303f57903244b9",
+        "rmb": 0.000282
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "27ecbc6761a1a856513cbeada6353ac81355824bcad329ecfc7f87eef2d6a1cb",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 7,
+          "stage": "turn"
+        },
+        "task": "013e0e6a6dd7c084b162",
+        "weight": 1
+      },
+      "usage": {
+        "id": "bc4f66d6c07a4666a42651aa1040134b",
+        "rmb": 0.000282
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "27ecbc6761a1a856513cbeada6353ac81355824bcad329ecfc7f87eef2d6a1cb",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 7,
+          "stage": "turn"
+        },
+        "task": "013e0e6a6dd7c084b162",
+        "weight": 2
+      },
+      "usage": {
+        "id": "bc4f66d6c07a4666a42651aa1040134b",
+        "rmb": 0.000282
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "27ecbc6761a1a856513cbeada6353ac81355824bcad329ecfc7f87eef2d6a1cb",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 7,
+          "stage": "turn"
+        },
+        "task": "013e0e6a6dd7c084b162",
+        "weight": 1
+      },
+      "usage": {
+        "id": "bc4f66d6c07a4666a42651aa1040134b",
+        "rmb": 0.000282
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "317eeeffde8fcff2c1e78ba311354a9d58087d68a6201e14ce93d3e09d43f9a4",
+      "snapshot": {
+        "arrival": 0,
+        "candidate": 1,
+        "cohort": 1,
+        "guard_action": 1,
+        "layout": "renewal-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 0,
+          "stage": "receipt"
+        },
+        "task": "68f8ef45f3c58d6df975",
+        "weight": 1
+      },
+      "usage": {
+        "id": "4c6cff7eb24a45ceb007407250da9f97",
+        "rmb": 0.0002715
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "317eeeffde8fcff2c1e78ba311354a9d58087d68a6201e14ce93d3e09d43f9a4",
+      "snapshot": {
+        "arrival": 0,
+        "candidate": 1,
+        "cohort": 1,
+        "guard_action": 1,
+        "layout": "renewal-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 0,
+          "stage": "receipt"
+        },
+        "task": "68f8ef45f3c58d6df975",
+        "weight": 1
+      },
+      "usage": {
+        "id": "4c6cff7eb24a45ceb007407250da9f97",
+        "rmb": 0.0002715
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "6eb97b9b8cfe2181e0dea82fdf09faaac438fb5a5d777c2820e9a4076dd3b171",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 1,
+        "cohort": 1,
+        "guard_action": 3,
+        "layout": "renewal-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 3,
+          "stage": "turn"
+        },
+        "task": "68f8ef45f3c58d6df975",
+        "weight": 2
+      },
+      "usage": {
+        "id": "e90fb819dde7410abe8cba81b1f3b8cd",
+        "rmb": 0.0002775
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "6eb97b9b8cfe2181e0dea82fdf09faaac438fb5a5d777c2820e9a4076dd3b171",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 1,
+        "cohort": 1,
+        "guard_action": 3,
+        "layout": "renewal-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 3,
+          "stage": "turn"
+        },
+        "task": "68f8ef45f3c58d6df975",
+        "weight": 1
+      },
+      "usage": {
+        "id": "e90fb819dde7410abe8cba81b1f3b8cd",
+        "rmb": 0.0002775
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "534059ac306870d53f1e30e805cbda3dab9ef3c1fedf28088d9e84badc145061",
+      "snapshot": {
+        "arrival": 0,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 0,
+          "stage": "receipt"
+        },
+        "task": "cc505c976aa000a53ff7",
+        "weight": 1
+      },
+      "usage": {
+        "id": "2fb3b2d2885a452b8455527ba48827aa",
+        "rmb": 0.0002795
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "534059ac306870d53f1e30e805cbda3dab9ef3c1fedf28088d9e84badc145061",
+      "snapshot": {
+        "arrival": 0,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 0,
+          "stage": "receipt"
+        },
+        "task": "cc505c976aa000a53ff7",
+        "weight": 1
+      },
+      "usage": {
+        "id": "2fb3b2d2885a452b8455527ba48827aa",
+        "rmb": 0.0002795
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "3ef546c5cc62095e9874c19b604532347dcc5b07844fa3a1ed79c3589937b91f",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 0
+          },
+          "round": 2,
+          "stage": "receipt"
+        },
+        "task": "cc505c976aa000a53ff7",
+        "weight": 1
+      },
+      "usage": {
+        "id": "f507463f3a7d41dfa7cbf30733885a09",
+        "rmb": 0.0002795
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "3ef546c5cc62095e9874c19b604532347dcc5b07844fa3a1ed79c3589937b91f",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 0
+          },
+          "round": 2,
+          "stage": "receipt"
+        },
+        "task": "cc505c976aa000a53ff7",
+        "weight": 2
+      },
+      "usage": {
+        "id": "f507463f3a7d41dfa7cbf30733885a09",
+        "rmb": 0.0002795
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "36bc0ab8bd9bf04b8f9b30aae0c3387fe78d1de2be539235ead275ca96522f80",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 2,
+          "stage": "turn"
+        },
+        "task": "ecf62bc67e582c538fbe",
+        "weight": 1
+      },
+      "usage": {
+        "id": "b7d63166a62b4fbf981e55bf9497cf08",
+        "rmb": 0.000276
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "36bc0ab8bd9bf04b8f9b30aae0c3387fe78d1de2be539235ead275ca96522f80",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 2,
+          "stage": "turn"
+        },
+        "task": "ecf62bc67e582c538fbe",
+        "weight": 2
+      },
+      "usage": {
+        "id": "b7d63166a62b4fbf981e55bf9497cf08",
+        "rmb": 0.000276
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "e30e89be3018267fd5c6f3954e01302677fb5bc39f9b916486939d2698e72b88",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 2,
+          "stage": "turn"
+        },
+        "task": "ecf62bc67e582c538fbe",
+        "weight": 1
+      },
+      "usage": {
+        "id": "109ff58371f94b9abd67e5257aadc68f",
+        "rmb": 0.0002815
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "623b946da90b7a0e0906ececf6630283b038804f8d2d0bfb24ec455ef9f87034",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 2,
+          "stage": "turn"
+        },
+        "task": "ecf62bc67e582c538fbe",
+        "weight": 1
+      },
+      "usage": {
+        "id": "6a4859b5774d44cba3b7ca9ff755e626",
+        "rmb": 0.000276
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "623b946da90b7a0e0906ececf6630283b038804f8d2d0bfb24ec455ef9f87034",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 2,
+          "stage": "turn"
+        },
+        "task": "ecf62bc67e582c538fbe",
+        "weight": 2
+      },
+      "usage": {
+        "id": "6a4859b5774d44cba3b7ca9ff755e626",
+        "rmb": 0.000276
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "d360dc3cd6a4c5c638bc42aad240e34274374e9f18a5a6c843c8fb39061e25c6",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 2,
+          "stage": "turn"
+        },
+        "task": "ecf62bc67e582c538fbe",
+        "weight": 1
+      },
+      "usage": {
+        "id": "834c200b87f14c2da8cb1d7c7d02d87b",
+        "rmb": 0.0002815
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "e5e332610809fe9b71081cbd8ed056dcbbf7d117e59e7d374f8f30a4cd5ec9f9",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "renewal-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 3,
+          "stage": "turn"
+        },
+        "task": "b2d461ed9fe3b3ca6f3f",
+        "weight": 2
+      },
+      "usage": {
+        "id": "a14dea3717fa4ec190f8c2fdd4be8d54",
+        "rmb": 0.00028
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "e5e332610809fe9b71081cbd8ed056dcbbf7d117e59e7d374f8f30a4cd5ec9f9",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "renewal-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 3,
+          "stage": "turn"
+        },
+        "task": "b2d461ed9fe3b3ca6f3f",
+        "weight": 1
+      },
+      "usage": {
+        "id": "a14dea3717fa4ec190f8c2fdd4be8d54",
+        "rmb": 0.00028
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "8e45f66c2d65a200888f62269f7eb84a2c3796f39fe45582c8be3e897e539889",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 3,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "b56133a706f31916cb59",
+        "weight": 1
+      },
+      "usage": {
+        "id": "317adb4b184d4dd4803387bf2afe6774",
+        "rmb": 0.000274
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "4ddd87832f23b5bc56193e3546de1e3bc80b14e734962decffbb7b556a74150e",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "b56133a706f31916cb59",
+        "weight": 2
+      },
+      "usage": {
+        "id": "2a4ade63da574ea796f434a0f8e8e820",
+        "rmb": 0.0002815
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "4ddd87832f23b5bc56193e3546de1e3bc80b14e734962decffbb7b556a74150e",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "b56133a706f31916cb59",
+        "weight": 1
+      },
+      "usage": {
+        "id": "2a4ade63da574ea796f434a0f8e8e820",
+        "rmb": 0.0002815
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "fb81bceddba915c0cbd097e72fbac7fdc717214c2fce82b3a6ec03ca5e075b2f",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 3,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "b56133a706f31916cb59",
+        "weight": 1
+      },
+      "usage": {
+        "id": "4019bcf442174f869026407764304ef9",
+        "rmb": 0.000274
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "c83197557f2d3fe2b74cc14fbc1b2eef5ac289ff6e80db207198b3b3e9153aec",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "b56133a706f31916cb59",
+        "weight": 2
+      },
+      "usage": {
+        "id": "d1b2bd0a97b845ab85e38d539a1e5d38",
+        "rmb": 0.0002815
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "c83197557f2d3fe2b74cc14fbc1b2eef5ac289ff6e80db207198b3b3e9153aec",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 0,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "b56133a706f31916cb59",
+        "weight": 1
+      },
+      "usage": {
+        "id": "d1b2bd0a97b845ab85e38d539a1e5d38",
+        "rmb": 0.0002815
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "fed3381e7a639282250326b5415eab0d98f396d964da4e8aaa2b0ccb7316fc8b",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 3,
+          "stage": "turn"
+        },
+        "task": "6bcf4edea105c2097baf",
+        "weight": 2
+      },
+      "usage": {
+        "id": "8ebfd125201b4ce6b234549e311deb25",
+        "rmb": 0.000278
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "d05facecd7a358e52c8290022546715fd0ec200b835d4f7982ecda3f19a41e66",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 3,
+          "stage": "turn"
+        },
+        "task": "6bcf4edea105c2097baf",
+        "weight": 1
+      },
+      "usage": {
+        "id": "17ac8d82a5a74bfeac43446bf0028f3a",
+        "rmb": 0.000278
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "f8b235378b55ae2d87e061e087ec0ad13b8de081f2a34005b189c268f21bf1b6",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "collateral-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 3,
+          "stage": "turn"
+        },
+        "task": "6bcf4edea105c2097baf",
+        "weight": 1
+      },
+      "usage": {
+        "id": "bbfe369a792d44b0b4115f79390c175a",
+        "rmb": 0.000278
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "2448ccdbc6fefd198a5d811217e4f3b8464f34a76f6a62c3c88430e076cc73d7",
+      "snapshot": {
+        "arrival": 0,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 0
+          },
+          "round": 1,
+          "stage": "receipt"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 1
+      },
+      "usage": {
+        "id": "e366652d8716447f9822326a9af7f3de",
+        "rmb": 0.0002775
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "1c7847dd9032ee2a24d8b36481c731265ee91a61e44a1c724d7db4ab977d4d76",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 3,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 1
+      },
+      "usage": {
+        "id": "5ef486ad1d09471f89cde9553771d969",
+        "rmb": 0.0002815
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "0b934178542b061177872191ecfa60d6cb614ff9734c1a68a0949910a5bd6e78",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 2
+      },
+      "usage": {
+        "id": "274904ea662f4347a55c65857fef3403",
+        "rmb": 0.0002855
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "0b934178542b061177872191ecfa60d6cb614ff9734c1a68a0949910a5bd6e78",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 1
+      },
+      "usage": {
+        "id": "274904ea662f4347a55c65857fef3403",
+        "rmb": 0.0002855
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "9a3299e2b1aadf75dd81f1f57f72bff51696eb44c3974602e77cf24c1538cbce",
+      "snapshot": {
+        "arrival": 0,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 2,
+          "stage": "receipt"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 1
+      },
+      "usage": {
+        "id": "a28a8c7600d7456096e08772121d3616",
+        "rmb": 0.0002835
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "e301907fcc7b80a8a3d4f8f52ac70d0f13ee1c08549b6256aa7144a195c2cfa4",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 3,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 1
+      },
+      "usage": {
+        "id": "368fd7a2827a4aca920938c94a125f2a",
+        "rmb": 0.0002815
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "54ca2caea1867d8b3454cd083403e0987a20794e1081d6ff71a56f29eee1b9c0",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 2
+      },
+      "usage": {
+        "id": "6e33f47cece64e86b3c23198b0e03601",
+        "rmb": 0.0002855
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "54ca2caea1867d8b3454cd083403e0987a20794e1081d6ff71a56f29eee1b9c0",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 1,
+          "stage": "turn"
+        },
+        "task": "61c4e51d09a4eddb04c0",
+        "weight": 1
+      },
+      "usage": {
+        "id": "6e33f47cece64e86b3c23198b0e03601",
+        "rmb": 0.0002855
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "d77117bc4b5e08069c83d8186ebddeedfed4018ade65f035bbe27bf2e49e3762",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "rebate-12",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 6,
+          "stage": "turn"
+        },
+        "task": "7b34cb87bb626d7f2ed0",
+        "weight": 2
+      },
+      "usage": {
+        "id": "48824df0538244e9860c8cfefc6f7ad8",
+        "rmb": 0.000288
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "d77117bc4b5e08069c83d8186ebddeedfed4018ade65f035bbe27bf2e49e3762",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "rebate-12",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 6,
+          "stage": "turn"
+        },
+        "task": "7b34cb87bb626d7f2ed0",
+        "weight": 1
+      },
+      "usage": {
+        "id": "48824df0538244e9860c8cfefc6f7ad8",
+        "rmb": 0.000288
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "aef7d6fa032bcc7dbff29500e22b7074e9600bd05d0442191dc745ce21684cb0",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 7,
+          "stage": "turn"
+        },
+        "task": "013e0e6a6dd7c084b162",
+        "weight": 1
+      },
+      "usage": {
+        "id": "00b059b95b144be8a86e2c2730c73c7b",
+        "rmb": 0.000286
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "aef7d6fa032bcc7dbff29500e22b7074e9600bd05d0442191dc745ce21684cb0",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 7,
+          "stage": "turn"
+        },
+        "task": "013e0e6a6dd7c084b162",
+        "weight": 2
+      },
+      "usage": {
+        "id": "00b059b95b144be8a86e2c2730c73c7b",
+        "rmb": 0.000286
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "aef7d6fa032bcc7dbff29500e22b7074e9600bd05d0442191dc745ce21684cb0",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 7,
+          "stage": "turn"
+        },
+        "task": "013e0e6a6dd7c084b162",
+        "weight": 1
+      },
+      "usage": {
+        "id": "00b059b95b144be8a86e2c2730c73c7b",
+        "rmb": 0.000286
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "27ecbc6761a1a856513cbeada6353ac81355824bcad329ecfc7f87eef2d6a1cb",
+      "snapshot": {
+        "arrival": 1,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 7,
+          "stage": "turn"
+        },
+        "task": "013e0e6a6dd7c084b162",
+        "weight": 1
+      },
+      "usage": {
+        "id": "7a149884d182485e9a5b23367ffdd43e",
+        "rmb": 0.000286
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "27ecbc6761a1a856513cbeada6353ac81355824bcad329ecfc7f87eef2d6a1cb",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 7,
+          "stage": "turn"
+        },
+        "task": "013e0e6a6dd7c084b162",
+        "weight": 2
+      },
+      "usage": {
+        "id": "7a149884d182485e9a5b23367ffdd43e",
+        "rmb": 0.000286
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 0
+      },
+      "original_valid": true,
+      "prompt": "27ecbc6761a1a856513cbeada6353ac81355824bcad329ecfc7f87eef2d6a1cb",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 0,
+        "cohort": 1,
+        "guard_action": 0,
+        "layout": "liquidity-13",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 7,
+          "stage": "turn"
+        },
+        "task": "013e0e6a6dd7c084b162",
+        "weight": 1
+      },
+      "usage": {
+        "id": "7a149884d182485e9a5b23367ffdd43e",
+        "rmb": 0.000286
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "317eeeffde8fcff2c1e78ba311354a9d58087d68a6201e14ce93d3e09d43f9a4",
+      "snapshot": {
+        "arrival": 0,
+        "candidate": 1,
+        "cohort": 1,
+        "guard_action": 1,
+        "layout": "renewal-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 0,
+          "stage": "receipt"
+        },
+        "task": "68f8ef45f3c58d6df975",
+        "weight": 1
+      },
+      "usage": {
+        "id": "4a9d339bcccf4d45acb7d98a82d9a6c8",
+        "rmb": 0.0002755
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "317eeeffde8fcff2c1e78ba311354a9d58087d68a6201e14ce93d3e09d43f9a4",
+      "snapshot": {
+        "arrival": 0,
+        "candidate": 1,
+        "cohort": 1,
+        "guard_action": 1,
+        "layout": "renewal-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          2,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 0,
+          "stage": "receipt"
+        },
+        "task": "68f8ef45f3c58d6df975",
+        "weight": 1
+      },
+      "usage": {
+        "id": "4a9d339bcccf4d45acb7d98a82d9a6c8",
+        "rmb": 0.0002755
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "6eb97b9b8cfe2181e0dea82fdf09faaac438fb5a5d777c2820e9a4076dd3b171",
+      "snapshot": {
+        "arrival": 2,
+        "candidate": 1,
+        "cohort": 1,
+        "guard_action": 3,
+        "layout": "renewal-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 3,
+          "stage": "turn"
+        },
+        "task": "68f8ef45f3c58d6df975",
+        "weight": 2
+      },
+      "usage": {
+        "id": "29863d36abeb4153baa2fb056f75c3be",
+        "rmb": 0.0002815
+      },
+      "valid": true
+    },
+    {
+      "arm": "menu-diff-with-recommendation",
+      "chosen": {
+        "action": 3
+      },
+      "original_valid": true,
+      "prompt": "6eb97b9b8cfe2181e0dea82fdf09faaac438fb5a5d777c2820e9a4076dd3b171",
+      "snapshot": {
+        "arrival": 3,
+        "candidate": 1,
+        "cohort": 1,
+        "guard_action": 3,
+        "layout": "renewal-14",
+        "new_actions": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "original_actions": [
+          3
+        ],
+        "rounds": [
+          0,
+          1,
+          3
+        ],
+        "scope": "briefed",
+        "target": {
+          "request": {
+            "action": 3
+          },
+          "round": 3,
+          "stage": "turn"
+        },
+        "task": "68f8ef45f3c58d6df975",
+        "weight": 1
+      },
+      "usage": {
+        "id": "29863d36abeb4153baa2fb056f75c3be",
+        "rmb": 0.0002815
+      },
+      "valid": true
+    }
+  ],
+  "usage": {
+    "rmb": 0.014038,
+    "unique": 50
+  }
+}

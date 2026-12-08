@@ -1,0 +1,6755 @@
+{
+  "condition": [
+    "staggered-with-opening",
+    "within-window"
+  ],
+  "manifest": "3e718a6f703b54e8f6fd97e9b18d9cd30211fcfab66261b810199971bfc23e43",
+  "rows": [
+    {
+      "bounds": {
+        "adapt": 700,
+        "best_fixed": 700,
+        "first_open": 700,
+        "fixed_timing": {
+          "0": 700,
+          "1": 652,
+          "2": 572,
+          "3": 532
+        },
+        "known_delivery": 700,
+        "known_market": 700,
+        "per_path": [
+          {
+            "adapt": 347,
+            "fixed_timing": {
+              "0": 347,
+              "1": 345,
+              "2": 225,
+              "3": 225
+            },
+            "known_delivery": 347,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 225,
+            "weight": 1
+          },
+          {
+            "adapt": 353,
+            "fixed_timing": {
+              "0": 353,
+              "1": 307,
+              "2": 347,
+              "3": 307
+            },
+            "known_delivery": 353,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 307,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 532
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "renewal-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 160,
+        "best_fixed": 160,
+        "first_open": 160,
+        "fixed_timing": {
+          "0": 160,
+          "1": 160,
+          "2": 160,
+          "3": 160
+        },
+        "known_delivery": 160,
+        "known_market": 160,
+        "per_path": [
+          {
+            "adapt": 80,
+            "fixed_timing": {
+              "0": 80,
+              "1": 80,
+              "2": 80,
+              "3": 80
+            },
+            "known_delivery": 80,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 80,
+            "weight": 1
+          },
+          {
+            "adapt": 80,
+            "fixed_timing": {
+              "0": 80,
+              "1": 80,
+              "2": 80,
+              "3": 80
+            },
+            "known_delivery": 80,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 80,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": 160
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "rebate-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -253,
+        "best_fixed": -253,
+        "first_open": -254,
+        "fixed_timing": {
+          "0": -254,
+          "1": -254,
+          "2": -253,
+          "3": -254
+        },
+        "known_delivery": -252,
+        "known_market": -253,
+        "per_path": [
+          {
+            "adapt": -127,
+            "fixed_timing": {
+              "0": -127,
+              "1": -127,
+              "2": -127,
+              "3": -127
+            },
+            "known_delivery": -126,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -127,
+            "weight": 1
+          },
+          {
+            "adapt": -126,
+            "fixed_timing": {
+              "0": -127,
+              "1": -127,
+              "2": -126,
+              "3": -127
+            },
+            "known_delivery": -126,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -127,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 4,
+        "wait": -254
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "rebate-12",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 864,
+        "best_fixed": 864,
+        "first_open": 864,
+        "fixed_timing": {
+          "0": 864,
+          "1": 822,
+          "2": 746,
+          "3": 714
+        },
+        "known_delivery": 864,
+        "known_market": 864,
+        "per_path": [
+          {
+            "adapt": 437,
+            "fixed_timing": {
+              "0": 437,
+              "1": 434,
+              "2": 326,
+              "3": 326
+            },
+            "known_delivery": 437,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 326,
+            "weight": 1
+          },
+          {
+            "adapt": 427,
+            "fixed_timing": {
+              "0": 427,
+              "1": 388,
+              "2": 420,
+              "3": 388
+            },
+            "known_delivery": 427,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 388,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 714
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-32",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 226,
+        "best_fixed": 226,
+        "first_open": 226,
+        "fixed_timing": {
+          "0": 226,
+          "1": 226,
+          "2": 226,
+          "3": 226
+        },
+        "known_delivery": 226,
+        "known_market": 226,
+        "per_path": [
+          {
+            "adapt": 113,
+            "fixed_timing": {
+              "0": 113,
+              "1": 113,
+              "2": 113,
+              "3": 113
+            },
+            "known_delivery": 113,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 113,
+            "weight": 1
+          },
+          {
+            "adapt": 113,
+            "fixed_timing": {
+              "0": 113,
+              "1": 113,
+              "2": 113,
+              "3": 113
+            },
+            "known_delivery": 113,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 113,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": 226
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-27",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 16,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 8
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -2500,
+        "best_fixed": -2500,
+        "first_open": -2500,
+        "fixed_timing": {
+          "0": -2500,
+          "1": -2500,
+          "2": -2500,
+          "3": -2500
+        },
+        "known_delivery": -2500,
+        "known_market": -2500,
+        "per_path": [
+          {
+            "adapt": -1250,
+            "fixed_timing": {
+              "0": -1250,
+              "1": -1250,
+              "2": -1250,
+              "3": -1250
+            },
+            "known_delivery": -1250,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1250,
+            "weight": 1
+          },
+          {
+            "adapt": -1250,
+            "fixed_timing": {
+              "0": -1250,
+              "1": -1250,
+              "2": -1250,
+              "3": -1250
+            },
+            "known_delivery": -1250,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1250,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -2500
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "collateral-14",
+      "rights": {
+        "answer_branches": 48,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": -284,
+        "best_fixed": -304,
+        "first_open": -304,
+        "fixed_timing": {
+          "0": -304,
+          "1": -313,
+          "2": -367,
+          "3": -396
+        },
+        "known_delivery": -284,
+        "known_market": -284,
+        "per_path": [
+          {
+            "adapt": -143,
+            "fixed_timing": {
+              "0": -152,
+              "1": -143,
+              "2": -226,
+              "3": -226
+            },
+            "known_delivery": -143,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -226,
+            "weight": 1
+          },
+          {
+            "adapt": -141,
+            "fixed_timing": {
+              "0": -152,
+              "1": -170,
+              "2": -141,
+              "3": -170
+            },
+            "known_delivery": -141,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -170,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": -396
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "rebate-12",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 321,
+        "best_fixed": 315,
+        "first_open": 314,
+        "fixed_timing": {
+          "0": 314,
+          "1": 315,
+          "2": 300,
+          "3": 294
+        },
+        "known_delivery": 322,
+        "known_market": 321,
+        "per_path": [
+          {
+            "adapt": 159,
+            "fixed_timing": {
+              "0": 157,
+              "1": 159,
+              "2": 138,
+              "3": 138
+            },
+            "known_delivery": 159,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 138,
+            "weight": 1
+          },
+          {
+            "adapt": 162,
+            "fixed_timing": {
+              "0": 157,
+              "1": 156,
+              "2": 162,
+              "3": 156
+            },
+            "known_delivery": 163,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 156,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": 294
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-27",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": -3370,
+        "best_fixed": -3370,
+        "first_open": -3370,
+        "fixed_timing": {
+          "0": -3370,
+          "1": -3370,
+          "2": -3370,
+          "3": -3370
+        },
+        "known_delivery": -3370,
+        "known_market": -3370,
+        "per_path": [
+          {
+            "adapt": -1685,
+            "fixed_timing": {
+              "0": -1685,
+              "1": -1685,
+              "2": -1685,
+              "3": -1685
+            },
+            "known_delivery": -1685,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1685,
+            "weight": 1
+          },
+          {
+            "adapt": -1685,
+            "fixed_timing": {
+              "0": -1685,
+              "1": -1685,
+              "2": -1685,
+              "3": -1685
+            },
+            "known_delivery": -1685,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1685,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -3370
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-25",
+      "rights": {
+        "answer_branches": 72,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 12,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 264,
+        "best_fixed": 264,
+        "first_open": 264,
+        "fixed_timing": {
+          "0": 264,
+          "1": 256,
+          "2": 256,
+          "3": 256
+        },
+        "known_delivery": 264,
+        "known_market": 264,
+        "per_path": [
+          {
+            "adapt": 132,
+            "fixed_timing": {
+              "0": 132,
+              "1": 128,
+              "2": 128,
+              "3": 128
+            },
+            "known_delivery": 132,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 128,
+            "weight": 1
+          },
+          {
+            "adapt": 132,
+            "fixed_timing": {
+              "0": 132,
+              "1": 128,
+              "2": 128,
+              "3": 128
+            },
+            "known_delivery": 132,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 128,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 256
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-27",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 16,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 8
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 604,
+        "best_fixed": 604,
+        "first_open": 604,
+        "fixed_timing": {
+          "0": 604,
+          "1": 588,
+          "2": 585,
+          "3": 585
+        },
+        "known_delivery": 604,
+        "known_market": 604,
+        "per_path": [
+          {
+            "adapt": 302,
+            "fixed_timing": {
+              "0": 302,
+              "1": 298,
+              "2": 295,
+              "3": 295
+            },
+            "known_delivery": 304,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 295,
+            "weight": 1
+          },
+          {
+            "adapt": 302,
+            "fixed_timing": {
+              "0": 302,
+              "1": 290,
+              "2": 290,
+              "3": 290
+            },
+            "known_delivery": 302,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 290,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 585
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "renewal-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 162,
+        "best_fixed": 162,
+        "first_open": 162,
+        "fixed_timing": {
+          "0": 162,
+          "1": -6,
+          "2": -6,
+          "3": -6
+        },
+        "known_delivery": 162,
+        "known_market": 162,
+        "per_path": [
+          {
+            "adapt": 81,
+            "fixed_timing": {
+              "0": 81,
+              "1": -3,
+              "2": -3,
+              "3": -3
+            },
+            "known_delivery": 81,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -3,
+            "weight": 1
+          },
+          {
+            "adapt": 81,
+            "fixed_timing": {
+              "0": 81,
+              "1": -3,
+              "2": -3,
+              "3": -3
+            },
+            "known_delivery": 81,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -3,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": -6
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "renewal-14",
+      "rights": {
+        "answer_branches": 48,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 616,
+        "best_fixed": 612,
+        "first_open": 612,
+        "fixed_timing": {
+          "0": 612,
+          "1": 571,
+          "2": 481,
+          "3": 436
+        },
+        "known_delivery": 616,
+        "known_market": 616,
+        "per_path": [
+          {
+            "adapt": 307,
+            "fixed_timing": {
+              "0": 306,
+              "1": 307,
+              "2": 172,
+              "3": 172
+            },
+            "known_delivery": 307,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 172,
+            "weight": 1
+          },
+          {
+            "adapt": 309,
+            "fixed_timing": {
+              "0": 306,
+              "1": 264,
+              "2": 309,
+              "3": 264
+            },
+            "known_delivery": 309,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 264,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": 436
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "collateral-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 42,
+        "best_fixed": 42,
+        "first_open": 42,
+        "fixed_timing": {
+          "0": 42,
+          "1": -39,
+          "2": -181,
+          "3": -240
+        },
+        "known_delivery": 42,
+        "known_market": 43,
+        "per_path": [
+          {
+            "adapt": 22,
+            "fixed_timing": {
+              "0": 21,
+              "1": 22,
+              "2": -179,
+              "3": -179
+            },
+            "known_delivery": 22,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -179,
+            "weight": 1
+          },
+          {
+            "adapt": 21,
+            "fixed_timing": {
+              "0": 21,
+              "1": -61,
+              "2": -2,
+              "3": -61
+            },
+            "known_delivery": 21,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -61,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": -240
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "rebate-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 218,
+        "best_fixed": 218,
+        "first_open": 218,
+        "fixed_timing": {
+          "0": 218,
+          "1": 167,
+          "2": 130,
+          "3": 116
+        },
+        "known_delivery": 218,
+        "known_market": 218,
+        "per_path": [
+          {
+            "adapt": 100,
+            "fixed_timing": {
+              "0": 100,
+              "1": 93,
+              "2": 42,
+              "3": 42
+            },
+            "known_delivery": 100,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 42,
+            "weight": 1
+          },
+          {
+            "adapt": 118,
+            "fixed_timing": {
+              "0": 118,
+              "1": 74,
+              "2": 88,
+              "3": 74
+            },
+            "known_delivery": 118,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 74,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 116
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-27",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 620,
+        "best_fixed": 620,
+        "first_open": 620,
+        "fixed_timing": {
+          "0": 620,
+          "1": 620,
+          "2": 620,
+          "3": 620
+        },
+        "known_delivery": 620,
+        "known_market": 620,
+        "per_path": [
+          {
+            "adapt": 310,
+            "fixed_timing": {
+              "0": 310,
+              "1": 310,
+              "2": 310,
+              "3": 310
+            },
+            "known_delivery": 310,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 310,
+            "weight": 1
+          },
+          {
+            "adapt": 310,
+            "fixed_timing": {
+              "0": 310,
+              "1": 310,
+              "2": 310,
+              "3": 310
+            },
+            "known_delivery": 310,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 310,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": 620
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "collateral-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 1002,
+        "best_fixed": 1002,
+        "first_open": 1002,
+        "fixed_timing": {
+          "0": 1002,
+          "1": 987,
+          "2": 975,
+          "3": 975
+        },
+        "known_delivery": 1002,
+        "known_market": 1003,
+        "per_path": [
+          {
+            "adapt": 502,
+            "fixed_timing": {
+              "0": 501,
+              "1": 502,
+              "2": 490,
+              "3": 490
+            },
+            "known_delivery": 502,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 490,
+            "weight": 1
+          },
+          {
+            "adapt": 501,
+            "fixed_timing": {
+              "0": 501,
+              "1": 485,
+              "2": 485,
+              "3": 485
+            },
+            "known_delivery": 501,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 485,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 975
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-32",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -1120,
+        "best_fixed": -1120,
+        "first_open": -1120,
+        "fixed_timing": {
+          "0": -1120,
+          "1": -1120,
+          "2": -1120,
+          "3": -1120
+        },
+        "known_delivery": -1120,
+        "known_market": -1120,
+        "per_path": [
+          {
+            "adapt": -560,
+            "fixed_timing": {
+              "0": -560,
+              "1": -560,
+              "2": -560,
+              "3": -560
+            },
+            "known_delivery": -560,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -560,
+            "weight": 1
+          },
+          {
+            "adapt": -560,
+            "fixed_timing": {
+              "0": -560,
+              "1": -560,
+              "2": -560,
+              "3": -560
+            },
+            "known_delivery": -560,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -560,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -1120
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "rebate-12",
+      "rights": {
+        "answer_branches": 48,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 12,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 2110,
+        "best_fixed": 2110,
+        "first_open": 2110,
+        "fixed_timing": {
+          "0": 2110,
+          "1": 2073,
+          "2": 2073,
+          "3": 2073
+        },
+        "known_delivery": 2110,
+        "known_market": 2110,
+        "per_path": [
+          {
+            "adapt": 1055,
+            "fixed_timing": {
+              "0": 1055,
+              "1": 1038,
+              "2": 1038,
+              "3": 1038
+            },
+            "known_delivery": 1055,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 1038,
+            "weight": 1
+          },
+          {
+            "adapt": 1055,
+            "fixed_timing": {
+              "0": 1055,
+              "1": 1035,
+              "2": 1035,
+              "3": 1035
+            },
+            "known_delivery": 1055,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 1035,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 2073
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "liquidity-14",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 24,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 12
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 2140,
+        "best_fixed": 2140,
+        "first_open": 2140,
+        "fixed_timing": {
+          "0": 2140,
+          "1": 2126,
+          "2": 2114,
+          "3": 2114
+        },
+        "known_delivery": 2140,
+        "known_market": 2142,
+        "per_path": [
+          {
+            "adapt": 1072,
+            "fixed_timing": {
+              "0": 1070,
+              "1": 1072,
+              "2": 1060,
+              "3": 1060
+            },
+            "known_delivery": 1072,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 1060,
+            "weight": 1
+          },
+          {
+            "adapt": 1070,
+            "fixed_timing": {
+              "0": 1070,
+              "1": 1054,
+              "2": 1054,
+              "3": 1054
+            },
+            "known_delivery": 1070,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 1054,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 2114
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "liquidity-14",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 16,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 8
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -74,
+        "best_fixed": -74,
+        "first_open": -74,
+        "fixed_timing": {
+          "0": -74,
+          "1": -144,
+          "2": -260,
+          "3": -306
+        },
+        "known_delivery": -74,
+        "known_market": -74,
+        "per_path": [
+          {
+            "adapt": -31,
+            "fixed_timing": {
+              "0": -31,
+              "1": -35,
+              "2": -197,
+              "3": -197
+            },
+            "known_delivery": -31,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -197,
+            "weight": 1
+          },
+          {
+            "adapt": -43,
+            "fixed_timing": {
+              "0": -43,
+              "1": -109,
+              "2": -63,
+              "3": -109
+            },
+            "known_delivery": -43,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -109,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": -306
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "rebate-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 34,
+        "best_fixed": 34,
+        "first_open": 34,
+        "fixed_timing": {
+          "0": 34,
+          "1": 20,
+          "2": 8,
+          "3": 8
+        },
+        "known_delivery": 34,
+        "known_market": 36,
+        "per_path": [
+          {
+            "adapt": 19,
+            "fixed_timing": {
+              "0": 17,
+              "1": 19,
+              "2": 7,
+              "3": 7
+            },
+            "known_delivery": 19,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 7,
+            "weight": 1
+          },
+          {
+            "adapt": 17,
+            "fixed_timing": {
+              "0": 17,
+              "1": 1,
+              "2": 1,
+              "3": 1
+            },
+            "known_delivery": 17,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 1,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 8
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "rebate-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 642,
+        "best_fixed": 642,
+        "first_open": 642,
+        "fixed_timing": {
+          "0": 642,
+          "1": 621,
+          "2": 615,
+          "3": 615
+        },
+        "known_delivery": 642,
+        "known_market": 642,
+        "per_path": [
+          {
+            "adapt": 321,
+            "fixed_timing": {
+              "0": 321,
+              "1": 316,
+              "2": 310,
+              "3": 310
+            },
+            "known_delivery": 322,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 310,
+            "weight": 1
+          },
+          {
+            "adapt": 321,
+            "fixed_timing": {
+              "0": 321,
+              "1": 305,
+              "2": 305,
+              "3": 305
+            },
+            "known_delivery": 321,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 305,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 615
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "renewal-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 692,
+        "best_fixed": 692,
+        "first_open": 692,
+        "fixed_timing": {
+          "0": 692,
+          "1": 623,
+          "2": 571,
+          "3": 533
+        },
+        "known_delivery": 692,
+        "known_market": 695,
+        "per_path": [
+          {
+            "adapt": 351,
+            "fixed_timing": {
+              "0": 351,
+              "1": 317,
+              "2": 227,
+              "3": 227
+            },
+            "known_delivery": 351,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 227,
+            "weight": 1
+          },
+          {
+            "adapt": 344,
+            "fixed_timing": {
+              "0": 341,
+              "1": 306,
+              "2": 344,
+              "3": 306
+            },
+            "known_delivery": 344,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 306,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 533
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "liquidity-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 2142,
+        "best_fixed": 2142,
+        "first_open": 2142,
+        "fixed_timing": {
+          "0": 2142,
+          "1": 2068,
+          "2": 1940,
+          "3": 1888
+        },
+        "known_delivery": 2142,
+        "known_market": 2143,
+        "per_path": [
+          {
+            "adapt": 1072,
+            "fixed_timing": {
+              "0": 1071,
+              "1": 1072,
+              "2": 892,
+              "3": 892
+            },
+            "known_delivery": 1072,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 892,
+            "weight": 1
+          },
+          {
+            "adapt": 1071,
+            "fixed_timing": {
+              "0": 1071,
+              "1": 996,
+              "2": 1048,
+              "3": 996
+            },
+            "known_delivery": 1071,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 996,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 1888
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "liquidity-14",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 356,
+        "best_fixed": 352,
+        "first_open": 352,
+        "fixed_timing": {
+          "0": 352,
+          "1": 348,
+          "2": 332,
+          "3": 324
+        },
+        "known_delivery": 356,
+        "known_market": 356,
+        "per_path": [
+          {
+            "adapt": 177,
+            "fixed_timing": {
+              "0": 176,
+              "1": 177,
+              "2": 153,
+              "3": 153
+            },
+            "known_delivery": 177,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 153,
+            "weight": 1
+          },
+          {
+            "adapt": 179,
+            "fixed_timing": {
+              "0": 176,
+              "1": 171,
+              "2": 179,
+              "3": 171
+            },
+            "known_delivery": 179,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 171,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": 324
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-27",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": -208,
+        "best_fixed": -224,
+        "first_open": -272,
+        "fixed_timing": {
+          "0": -272,
+          "1": -224,
+          "2": -256,
+          "3": -272
+        },
+        "known_delivery": -208,
+        "known_market": -208,
+        "per_path": [
+          {
+            "adapt": -106,
+            "fixed_timing": {
+              "0": -154,
+              "1": -106,
+              "2": -154,
+              "3": -154
+            },
+            "known_delivery": -106,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -154,
+            "weight": 1
+          },
+          {
+            "adapt": -102,
+            "fixed_timing": {
+              "0": -118,
+              "1": -118,
+              "2": -102,
+              "3": -118
+            },
+            "known_delivery": -102,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -118,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": -272
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-30",
+      "rights": {
+        "answer_branches": 48,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 746,
+        "best_fixed": 744,
+        "first_open": 742,
+        "fixed_timing": {
+          "0": 742,
+          "1": 744,
+          "2": 740,
+          "3": 738
+        },
+        "known_delivery": 746,
+        "known_market": 746,
+        "per_path": [
+          {
+            "adapt": 372,
+            "fixed_timing": {
+              "0": 371,
+              "1": 372,
+              "2": 366,
+              "3": 366
+            },
+            "known_delivery": 372,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 366,
+            "weight": 1
+          },
+          {
+            "adapt": 374,
+            "fixed_timing": {
+              "0": 372,
+              "1": 372,
+              "2": 374,
+              "3": 372
+            },
+            "known_delivery": 374,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 372,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": 738
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "renewal-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": -1140,
+        "best_fixed": -1140,
+        "first_open": -1140,
+        "fixed_timing": {
+          "0": -1140,
+          "1": -1140,
+          "2": -1140,
+          "3": -1140
+        },
+        "known_delivery": -1140,
+        "known_market": -1140,
+        "per_path": [
+          {
+            "adapt": -570,
+            "fixed_timing": {
+              "0": -570,
+              "1": -570,
+              "2": -570,
+              "3": -570
+            },
+            "known_delivery": -570,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -570,
+            "weight": 1
+          },
+          {
+            "adapt": -570,
+            "fixed_timing": {
+              "0": -570,
+              "1": -570,
+              "2": -570,
+              "3": -570
+            },
+            "known_delivery": -570,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -570,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -1140
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "rebate-12",
+      "rights": {
+        "answer_branches": 72,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 12,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 80,
+        "best_fixed": 80,
+        "first_open": 80,
+        "fixed_timing": {
+          "0": 80,
+          "1": 80,
+          "2": 80,
+          "3": 80
+        },
+        "known_delivery": 80,
+        "known_market": 80,
+        "per_path": [
+          {
+            "adapt": 40,
+            "fixed_timing": {
+              "0": 40,
+              "1": 40,
+              "2": 40,
+              "3": 40
+            },
+            "known_delivery": 40,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 40,
+            "weight": 1
+          },
+          {
+            "adapt": 40,
+            "fixed_timing": {
+              "0": 40,
+              "1": 40,
+              "2": 40,
+              "3": 40
+            },
+            "known_delivery": 40,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 40,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": 80
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "renewal-14",
+      "rights": {
+        "answer_branches": 24,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 4,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -2190,
+        "best_fixed": -2190,
+        "first_open": -2190,
+        "fixed_timing": {
+          "0": -2190,
+          "1": -2190,
+          "2": -2190,
+          "3": -2190
+        },
+        "known_delivery": -2190,
+        "known_market": -2190,
+        "per_path": [
+          {
+            "adapt": -1095,
+            "fixed_timing": {
+              "0": -1095,
+              "1": -1095,
+              "2": -1095,
+              "3": -1095
+            },
+            "known_delivery": -1095,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1095,
+            "weight": 1
+          },
+          {
+            "adapt": -1095,
+            "fixed_timing": {
+              "0": -1095,
+              "1": -1095,
+              "2": -1095,
+              "3": -1095
+            },
+            "known_delivery": -1095,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1095,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -2190
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "collateral-14",
+      "rights": {
+        "answer_branches": 16,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 4,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -50,
+        "best_fixed": -50,
+        "first_open": -50,
+        "fixed_timing": {
+          "0": -50,
+          "1": -50,
+          "2": -50,
+          "3": -50
+        },
+        "known_delivery": -50,
+        "known_market": -50,
+        "per_path": [
+          {
+            "adapt": -25,
+            "fixed_timing": {
+              "0": -25,
+              "1": -25,
+              "2": -25,
+              "3": -25
+            },
+            "known_delivery": -25,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -25,
+            "weight": 1
+          },
+          {
+            "adapt": -25,
+            "fixed_timing": {
+              "0": -25,
+              "1": -25,
+              "2": -25,
+              "3": -25
+            },
+            "known_delivery": -25,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -25,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -50
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "renewal-14",
+      "rights": {
+        "answer_branches": 48,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": -110,
+        "best_fixed": -110,
+        "first_open": -110,
+        "fixed_timing": {
+          "0": -110,
+          "1": -110,
+          "2": -110,
+          "3": -110
+        },
+        "known_delivery": -110,
+        "known_market": -110,
+        "per_path": [
+          {
+            "adapt": -55,
+            "fixed_timing": {
+              "0": -55,
+              "1": -55,
+              "2": -55,
+              "3": -55
+            },
+            "known_delivery": -55,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -55,
+            "weight": 1
+          },
+          {
+            "adapt": -55,
+            "fixed_timing": {
+              "0": -55,
+              "1": -55,
+              "2": -55,
+              "3": -55
+            },
+            "known_delivery": -55,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -55,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -110
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-30",
+      "rights": {
+        "answer_branches": 32,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 30,
+        "best_fixed": 30,
+        "first_open": 30,
+        "fixed_timing": {
+          "0": 30,
+          "1": -111,
+          "2": -177,
+          "3": -177
+        },
+        "known_delivery": 30,
+        "known_market": 30,
+        "per_path": [
+          {
+            "adapt": 9,
+            "fixed_timing": {
+              "0": 9,
+              "1": -10,
+              "2": -76,
+              "3": -76
+            },
+            "known_delivery": 9,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -76,
+            "weight": 1
+          },
+          {
+            "adapt": 21,
+            "fixed_timing": {
+              "0": 21,
+              "1": -101,
+              "2": -101,
+              "3": -101
+            },
+            "known_delivery": 21,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -101,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": -177
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-30",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 624,
+        "best_fixed": 624,
+        "first_open": 624,
+        "fixed_timing": {
+          "0": 624,
+          "1": 567,
+          "2": 529,
+          "3": 498
+        },
+        "known_delivery": 624,
+        "known_market": 630,
+        "per_path": [
+          {
+            "adapt": 317,
+            "fixed_timing": {
+              "0": 317,
+              "1": 285,
+              "2": 216,
+              "3": 216
+            },
+            "known_delivery": 317,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 216,
+            "weight": 1
+          },
+          {
+            "adapt": 313,
+            "fixed_timing": {
+              "0": 307,
+              "1": 282,
+              "2": 313,
+              "3": 282
+            },
+            "known_delivery": 313,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 282,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 498
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "liquidity-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 762,
+        "best_fixed": 762,
+        "first_open": 762,
+        "fixed_timing": {
+          "0": 762,
+          "1": 741,
+          "2": 735,
+          "3": 735
+        },
+        "known_delivery": 762,
+        "known_market": 762,
+        "per_path": [
+          {
+            "adapt": 381,
+            "fixed_timing": {
+              "0": 381,
+              "1": 376,
+              "2": 370,
+              "3": 370
+            },
+            "known_delivery": 382,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 370,
+            "weight": 1
+          },
+          {
+            "adapt": 381,
+            "fixed_timing": {
+              "0": 381,
+              "1": 365,
+              "2": 365,
+              "3": 365
+            },
+            "known_delivery": 381,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 365,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 735
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "liquidity-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 257,
+        "best_fixed": 257,
+        "first_open": 152,
+        "fixed_timing": {
+          "0": 152,
+          "1": 257,
+          "2": 152,
+          "3": 152
+        },
+        "known_delivery": 257,
+        "known_market": 257,
+        "per_path": [
+          {
+            "adapt": 217,
+            "fixed_timing": {
+              "0": 112,
+              "1": 217,
+              "2": 112,
+              "3": 112
+            },
+            "known_delivery": 217,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 112,
+            "weight": 1
+          },
+          {
+            "adapt": 40,
+            "fixed_timing": {
+              "0": 40,
+              "1": 40,
+              "2": 40,
+              "3": 40
+            },
+            "known_delivery": 40,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 40,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 12,
+        "wait": 152
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "renewal-14",
+      "rights": {
+        "answer_branches": 16,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 4,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 152,
+        "best_fixed": 152,
+        "first_open": 152,
+        "fixed_timing": {
+          "0": 152,
+          "1": 60,
+          "2": -21,
+          "3": -78
+        },
+        "known_delivery": 152,
+        "known_market": 155,
+        "per_path": [
+          {
+            "adapt": 76,
+            "fixed_timing": {
+              "0": 76,
+              "1": 38,
+              "2": -100,
+              "3": -100
+            },
+            "known_delivery": 76,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -100,
+            "weight": 1
+          },
+          {
+            "adapt": 79,
+            "fixed_timing": {
+              "0": 76,
+              "1": 22,
+              "2": 79,
+              "3": 22
+            },
+            "known_delivery": 79,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 22,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": -78
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "rebate-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 2202,
+        "best_fixed": 2202,
+        "first_open": 2202,
+        "fixed_timing": {
+          "0": 2202,
+          "1": 2186,
+          "2": 2186,
+          "3": 2186
+        },
+        "known_delivery": 2202,
+        "known_market": 2202,
+        "per_path": [
+          {
+            "adapt": 1101,
+            "fixed_timing": {
+              "0": 1101,
+              "1": 1093,
+              "2": 1093,
+              "3": 1093
+            },
+            "known_delivery": 1101,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 1093,
+            "weight": 1
+          },
+          {
+            "adapt": 1101,
+            "fixed_timing": {
+              "0": 1101,
+              "1": 1093,
+              "2": 1093,
+              "3": 1093
+            },
+            "known_delivery": 1101,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 1093,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 2186
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "liquidity-14",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 16,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 8
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 770,
+        "best_fixed": 770,
+        "first_open": 770,
+        "fixed_timing": {
+          "0": 770,
+          "1": 707,
+          "2": 597,
+          "3": 542
+        },
+        "known_delivery": 770,
+        "known_market": 770,
+        "per_path": [
+          {
+            "adapt": 382,
+            "fixed_timing": {
+              "0": 382,
+              "1": 380,
+              "2": 215,
+              "3": 215
+            },
+            "known_delivery": 382,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 215,
+            "weight": 1
+          },
+          {
+            "adapt": 388,
+            "fixed_timing": {
+              "0": 388,
+              "1": 327,
+              "2": 382,
+              "3": 327
+            },
+            "known_delivery": 388,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 327,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 542
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-32",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 144,
+        "best_fixed": 144,
+        "first_open": 144,
+        "fixed_timing": {
+          "0": 144,
+          "1": 121,
+          "2": 112,
+          "3": 112
+        },
+        "known_delivery": 144,
+        "known_market": 144,
+        "per_path": [
+          {
+            "adapt": 72,
+            "fixed_timing": {
+              "0": 72,
+              "1": 59,
+              "2": 50,
+              "3": 50
+            },
+            "known_delivery": 72,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 50,
+            "weight": 1
+          },
+          {
+            "adapt": 72,
+            "fixed_timing": {
+              "0": 72,
+              "1": 62,
+              "2": 62,
+              "3": 62
+            },
+            "known_delivery": 72,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 62,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 112
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-30",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -2500,
+        "best_fixed": -2500,
+        "first_open": -2500,
+        "fixed_timing": {
+          "0": -2500,
+          "1": -2500,
+          "2": -2500,
+          "3": -2500
+        },
+        "known_delivery": -2500,
+        "known_market": -2500,
+        "per_path": [
+          {
+            "adapt": -1250,
+            "fixed_timing": {
+              "0": -1250,
+              "1": -1250,
+              "2": -1250,
+              "3": -1250
+            },
+            "known_delivery": -1250,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1250,
+            "weight": 1
+          },
+          {
+            "adapt": -1250,
+            "fixed_timing": {
+              "0": -1250,
+              "1": -1250,
+              "2": -1250,
+              "3": -1250
+            },
+            "known_delivery": -1250,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1250,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -2500
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "collateral-14",
+      "rights": {
+        "answer_branches": 32,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": -3690,
+        "best_fixed": -3690,
+        "first_open": -3690,
+        "fixed_timing": {
+          "0": -3690,
+          "1": -3690,
+          "2": -3690,
+          "3": -3690
+        },
+        "known_delivery": -3690,
+        "known_market": -3690,
+        "per_path": [
+          {
+            "adapt": -1845,
+            "fixed_timing": {
+              "0": -1845,
+              "1": -1845,
+              "2": -1845,
+              "3": -1845
+            },
+            "known_delivery": -1845,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1845,
+            "weight": 1
+          },
+          {
+            "adapt": -1845,
+            "fixed_timing": {
+              "0": -1845,
+              "1": -1845,
+              "2": -1845,
+              "3": -1845
+            },
+            "known_delivery": -1845,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1845,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -3690
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-25",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": -3370,
+        "best_fixed": -3370,
+        "first_open": -3370,
+        "fixed_timing": {
+          "0": -3370,
+          "1": -3370,
+          "2": -3370,
+          "3": -3370
+        },
+        "known_delivery": -3370,
+        "known_market": -3370,
+        "per_path": [
+          {
+            "adapt": -1685,
+            "fixed_timing": {
+              "0": -1685,
+              "1": -1685,
+              "2": -1685,
+              "3": -1685
+            },
+            "known_delivery": -1685,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1685,
+            "weight": 1
+          },
+          {
+            "adapt": -1685,
+            "fixed_timing": {
+              "0": -1685,
+              "1": -1685,
+              "2": -1685,
+              "3": -1685
+            },
+            "known_delivery": -1685,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1685,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -3370
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-25",
+      "rights": {
+        "answer_branches": 48,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 12,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -140,
+        "best_fixed": -140,
+        "first_open": -140,
+        "fixed_timing": {
+          "0": -140,
+          "1": -140,
+          "2": -140,
+          "3": -140
+        },
+        "known_delivery": -140,
+        "known_market": -140,
+        "per_path": [
+          {
+            "adapt": -70,
+            "fixed_timing": {
+              "0": -70,
+              "1": -70,
+              "2": -70,
+              "3": -70
+            },
+            "known_delivery": -70,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -70,
+            "weight": 1
+          },
+          {
+            "adapt": -70,
+            "fixed_timing": {
+              "0": -70,
+              "1": -70,
+              "2": -70,
+              "3": -70
+            },
+            "known_delivery": -70,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -70,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -140
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-30",
+      "rights": {
+        "answer_branches": 32,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": -2160,
+        "best_fixed": -2160,
+        "first_open": -2160,
+        "fixed_timing": {
+          "0": -2160,
+          "1": -2160,
+          "2": -2160,
+          "3": -2160
+        },
+        "known_delivery": -2160,
+        "known_market": -2160,
+        "per_path": [
+          {
+            "adapt": -1080,
+            "fixed_timing": {
+              "0": -1080,
+              "1": -1080,
+              "2": -1080,
+              "3": -1080
+            },
+            "known_delivery": -1080,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1080,
+            "weight": 1
+          },
+          {
+            "adapt": -1080,
+            "fixed_timing": {
+              "0": -1080,
+              "1": -1080,
+              "2": -1080,
+              "3": -1080
+            },
+            "known_delivery": -1080,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1080,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -2160
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "collateral-14",
+      "rights": {
+        "answer_branches": 32,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 849,
+        "best_fixed": 848,
+        "first_open": 848,
+        "fixed_timing": {
+          "0": 848,
+          "1": 801,
+          "2": 705,
+          "3": 657
+        },
+        "known_delivery": 850,
+        "known_market": 851,
+        "per_path": [
+          {
+            "adapt": 427,
+            "fixed_timing": {
+              "0": 427,
+              "1": 425,
+              "2": 281,
+              "3": 281
+            },
+            "known_delivery": 427,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 281,
+            "weight": 1
+          },
+          {
+            "adapt": 424,
+            "fixed_timing": {
+              "0": 421,
+              "1": 376,
+              "2": 424,
+              "3": 376
+            },
+            "known_delivery": 424,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 376,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": 657
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "liquidity-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": -2500,
+        "best_fixed": -2500,
+        "first_open": -2500,
+        "fixed_timing": {
+          "0": -2500,
+          "1": -2500,
+          "2": -2500,
+          "3": -2500
+        },
+        "known_delivery": -2500,
+        "known_market": -2500,
+        "per_path": [
+          {
+            "adapt": -1250,
+            "fixed_timing": {
+              "0": -1250,
+              "1": -1250,
+              "2": -1250,
+              "3": -1250
+            },
+            "known_delivery": -1250,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1250,
+            "weight": 1
+          },
+          {
+            "adapt": -1250,
+            "fixed_timing": {
+              "0": -1250,
+              "1": -1250,
+              "2": -1250,
+              "3": -1250
+            },
+            "known_delivery": -1250,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1250,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -2500
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "collateral-14",
+      "rights": {
+        "answer_branches": 48,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 922,
+        "best_fixed": 922,
+        "first_open": 922,
+        "fixed_timing": {
+          "0": 922,
+          "1": 915,
+          "2": 909,
+          "3": 909
+        },
+        "known_delivery": 922,
+        "known_market": 923,
+        "per_path": [
+          {
+            "adapt": 462,
+            "fixed_timing": {
+              "0": 461,
+              "1": 462,
+              "2": 456,
+              "3": 456
+            },
+            "known_delivery": 462,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 456,
+            "weight": 1
+          },
+          {
+            "adapt": 461,
+            "fixed_timing": {
+              "0": 461,
+              "1": 453,
+              "2": 453,
+              "3": 453
+            },
+            "known_delivery": 461,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 453,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 909
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "collateral-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 116,
+        "best_fixed": 116,
+        "first_open": 116,
+        "fixed_timing": {
+          "0": 116,
+          "1": -51,
+          "2": -150,
+          "3": -150
+        },
+        "known_delivery": 116,
+        "known_market": 116,
+        "per_path": [
+          {
+            "adapt": 49,
+            "fixed_timing": {
+              "0": 49,
+              "1": 41,
+              "2": -58,
+              "3": -58
+            },
+            "known_delivery": 49,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -58,
+            "weight": 1
+          },
+          {
+            "adapt": 67,
+            "fixed_timing": {
+              "0": 67,
+              "1": -92,
+              "2": -92,
+              "3": -92
+            },
+            "known_delivery": 67,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -92,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": -150
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-30",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 80,
+        "best_fixed": 80,
+        "first_open": 80,
+        "fixed_timing": {
+          "0": 80,
+          "1": 80,
+          "2": 80,
+          "3": 80
+        },
+        "known_delivery": 80,
+        "known_market": 80,
+        "per_path": [
+          {
+            "adapt": 40,
+            "fixed_timing": {
+              "0": 40,
+              "1": 40,
+              "2": 40,
+              "3": 40
+            },
+            "known_delivery": 40,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 40,
+            "weight": 1
+          },
+          {
+            "adapt": 40,
+            "fixed_timing": {
+              "0": 40,
+              "1": 40,
+              "2": 40,
+              "3": 40
+            },
+            "known_delivery": 40,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 40,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": 80
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "renewal-14",
+      "rights": {
+        "answer_branches": 24,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 4,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 632,
+        "best_fixed": 632,
+        "first_open": 632,
+        "fixed_timing": {
+          "0": 632,
+          "1": 577,
+          "2": 503,
+          "3": 478
+        },
+        "known_delivery": 632,
+        "known_market": 632,
+        "per_path": [
+          {
+            "adapt": 313,
+            "fixed_timing": {
+              "0": 313,
+              "1": 312,
+              "2": 213,
+              "3": 213
+            },
+            "known_delivery": 313,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 213,
+            "weight": 1
+          },
+          {
+            "adapt": 319,
+            "fixed_timing": {
+              "0": 319,
+              "1": 265,
+              "2": 290,
+              "3": 265
+            },
+            "known_delivery": 319,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 265,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 478
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "renewal-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 711,
+        "best_fixed": 711,
+        "first_open": 708,
+        "fixed_timing": {
+          "0": 708,
+          "1": 711,
+          "2": 708,
+          "3": 708
+        },
+        "known_delivery": 712,
+        "known_market": 711,
+        "per_path": [
+          {
+            "adapt": 354,
+            "fixed_timing": {
+              "0": 352,
+              "1": 354,
+              "2": 351,
+              "3": 351
+            },
+            "known_delivery": 354,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 351,
+            "weight": 1
+          },
+          {
+            "adapt": 357,
+            "fixed_timing": {
+              "0": 357,
+              "1": 357,
+              "2": 357,
+              "3": 357
+            },
+            "known_delivery": 358,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 357,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 12,
+        "wait": 708
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "renewal-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 1990,
+        "best_fixed": 1951,
+        "first_open": 1918,
+        "fixed_timing": {
+          "0": 1918,
+          "1": 1951,
+          "2": 1849,
+          "3": 1810
+        },
+        "known_delivery": 1990,
+        "known_market": 1990,
+        "per_path": [
+          {
+            "adapt": 1009,
+            "fixed_timing": {
+              "0": 965,
+              "1": 1009,
+              "2": 868,
+              "3": 868
+            },
+            "known_delivery": 1009,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 868,
+            "weight": 1
+          },
+          {
+            "adapt": 981,
+            "fixed_timing": {
+              "0": 953,
+              "1": 942,
+              "2": 981,
+              "3": 942
+            },
+            "known_delivery": 981,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 942,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": 1810
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "liquidity-14",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -144,
+        "best_fixed": -167,
+        "first_open": -236,
+        "fixed_timing": {
+          "0": -236,
+          "1": -167,
+          "2": -213,
+          "3": -236
+        },
+        "known_delivery": -144,
+        "known_market": -144,
+        "per_path": [
+          {
+            "adapt": -73,
+            "fixed_timing": {
+              "0": -142,
+              "1": -73,
+              "2": -142,
+              "3": -142
+            },
+            "known_delivery": -73,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -142,
+            "weight": 1
+          },
+          {
+            "adapt": -71,
+            "fixed_timing": {
+              "0": -94,
+              "1": -94,
+              "2": -71,
+              "3": -94
+            },
+            "known_delivery": -71,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -94,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": -236
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-30",
+      "rights": {
+        "answer_branches": 48,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": -348,
+        "best_fixed": -370,
+        "first_open": -372,
+        "fixed_timing": {
+          "0": -372,
+          "1": -370,
+          "2": -410,
+          "3": -432
+        },
+        "known_delivery": -348,
+        "known_market": -348,
+        "per_path": [
+          {
+            "adapt": -176,
+            "fixed_timing": {
+              "0": -186,
+              "1": -176,
+              "2": -238,
+              "3": -238
+            },
+            "known_delivery": -176,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -238,
+            "weight": 1
+          },
+          {
+            "adapt": -172,
+            "fixed_timing": {
+              "0": -186,
+              "1": -194,
+              "2": -172,
+              "3": -194
+            },
+            "known_delivery": -172,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -194,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": -432
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "rebate-12",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 805,
+        "best_fixed": 800,
+        "first_open": 800,
+        "fixed_timing": {
+          "0": 800,
+          "1": 768,
+          "2": 694,
+          "3": 657
+        },
+        "known_delivery": 805,
+        "known_market": 806,
+        "per_path": [
+          {
+            "adapt": 403,
+            "fixed_timing": {
+              "0": 403,
+              "1": 402,
+              "2": 291,
+              "3": 291
+            },
+            "known_delivery": 403,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 291,
+            "weight": 1
+          },
+          {
+            "adapt": 403,
+            "fixed_timing": {
+              "0": 397,
+              "1": 366,
+              "2": 403,
+              "3": 366
+            },
+            "known_delivery": 403,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 366,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": 657
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "collateral-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 84,
+        "best_fixed": 84,
+        "first_open": 84,
+        "fixed_timing": {
+          "0": 84,
+          "1": 3,
+          "2": -64,
+          "3": -114
+        },
+        "known_delivery": 84,
+        "known_market": 90,
+        "per_path": [
+          {
+            "adapt": 42,
+            "fixed_timing": {
+              "0": 42,
+              "1": 5,
+              "2": -112,
+              "3": -112
+            },
+            "known_delivery": 42,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -112,
+            "weight": 1
+          },
+          {
+            "adapt": 48,
+            "fixed_timing": {
+              "0": 42,
+              "1": -2,
+              "2": 48,
+              "3": -2
+            },
+            "known_delivery": 48,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -2,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": -114
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "rebate-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -1110,
+        "best_fixed": -1110,
+        "first_open": -1110,
+        "fixed_timing": {
+          "0": -1110,
+          "1": -1110,
+          "2": -1110,
+          "3": -1110
+        },
+        "known_delivery": -1110,
+        "known_market": -1110,
+        "per_path": [
+          {
+            "adapt": -555,
+            "fixed_timing": {
+              "0": -555,
+              "1": -555,
+              "2": -555,
+              "3": -555
+            },
+            "known_delivery": -555,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -555,
+            "weight": 1
+          },
+          {
+            "adapt": -555,
+            "fixed_timing": {
+              "0": -555,
+              "1": -555,
+              "2": -555,
+              "3": -555
+            },
+            "known_delivery": -555,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -555,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -1110
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "rebate-12",
+      "rights": {
+        "answer_branches": 48,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 12,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": -284,
+        "best_fixed": -284,
+        "first_open": -284,
+        "fixed_timing": {
+          "0": -284,
+          "1": -284,
+          "2": -284,
+          "3": -284
+        },
+        "known_delivery": -284,
+        "known_market": -284,
+        "per_path": [
+          {
+            "adapt": -142,
+            "fixed_timing": {
+              "0": -142,
+              "1": -142,
+              "2": -142,
+              "3": -142
+            },
+            "known_delivery": -142,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -142,
+            "weight": 1
+          },
+          {
+            "adapt": -142,
+            "fixed_timing": {
+              "0": -142,
+              "1": -142,
+              "2": -142,
+              "3": -142
+            },
+            "known_delivery": -142,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -142,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -284
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "rebate-12",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 782,
+        "best_fixed": 781,
+        "first_open": 778,
+        "fixed_timing": {
+          "0": 778,
+          "1": 781,
+          "2": 779,
+          "3": 778
+        },
+        "known_delivery": 782,
+        "known_market": 782,
+        "per_path": [
+          {
+            "adapt": 389,
+            "fixed_timing": {
+              "0": 387,
+              "1": 389,
+              "2": 386,
+              "3": 386
+            },
+            "known_delivery": 389,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 386,
+            "weight": 1
+          },
+          {
+            "adapt": 393,
+            "fixed_timing": {
+              "0": 392,
+              "1": 392,
+              "2": 393,
+              "3": 392
+            },
+            "known_delivery": 393,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 392,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": 778
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-32",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 932,
+        "best_fixed": 932,
+        "first_open": 932,
+        "fixed_timing": {
+          "0": 932,
+          "1": 879,
+          "2": 789,
+          "3": 750
+        },
+        "known_delivery": 932,
+        "known_market": 932,
+        "per_path": [
+          {
+            "adapt": 471,
+            "fixed_timing": {
+              "0": 471,
+              "1": 467,
+              "2": 338,
+              "3": 338
+            },
+            "known_delivery": 471,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 338,
+            "weight": 1
+          },
+          {
+            "adapt": 461,
+            "fixed_timing": {
+              "0": 461,
+              "1": 412,
+              "2": 451,
+              "3": 412
+            },
+            "known_delivery": 461,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 412,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 750
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-32",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -2500,
+        "best_fixed": -2500,
+        "first_open": -2500,
+        "fixed_timing": {
+          "0": -2500,
+          "1": -2500,
+          "2": -2500,
+          "3": -2500
+        },
+        "known_delivery": -2500,
+        "known_market": -2500,
+        "per_path": [
+          {
+            "adapt": -1250,
+            "fixed_timing": {
+              "0": -1250,
+              "1": -1250,
+              "2": -1250,
+              "3": -1250
+            },
+            "known_delivery": -1250,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1250,
+            "weight": 1
+          },
+          {
+            "adapt": -1250,
+            "fixed_timing": {
+              "0": -1250,
+              "1": -1250,
+              "2": -1250,
+              "3": -1250
+            },
+            "known_delivery": -1250,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1250,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -2500
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "collateral-14",
+      "rights": {
+        "answer_branches": 32,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 190,
+        "best_fixed": 190,
+        "first_open": 190,
+        "fixed_timing": {
+          "0": 190,
+          "1": 190,
+          "2": 190,
+          "3": 190
+        },
+        "known_delivery": 190,
+        "known_market": 190,
+        "per_path": [
+          {
+            "adapt": 95,
+            "fixed_timing": {
+              "0": 95,
+              "1": 95,
+              "2": 95,
+              "3": 95
+            },
+            "known_delivery": 95,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 95,
+            "weight": 1
+          },
+          {
+            "adapt": 95,
+            "fixed_timing": {
+              "0": 95,
+              "1": 95,
+              "2": 95,
+              "3": 95
+            },
+            "known_delivery": 95,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 95,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": 190
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "rebate-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 239,
+        "best_fixed": 239,
+        "first_open": 146,
+        "fixed_timing": {
+          "0": 146,
+          "1": 239,
+          "2": 146,
+          "3": 146
+        },
+        "known_delivery": 239,
+        "known_market": 239,
+        "per_path": [
+          {
+            "adapt": 199,
+            "fixed_timing": {
+              "0": 106,
+              "1": 199,
+              "2": 106,
+              "3": 106
+            },
+            "known_delivery": 199,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 106,
+            "weight": 1
+          },
+          {
+            "adapt": 40,
+            "fixed_timing": {
+              "0": 40,
+              "1": 40,
+              "2": 40,
+              "3": 40
+            },
+            "known_delivery": 40,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 40,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 12,
+        "wait": 146
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "renewal-14",
+      "rights": {
+        "answer_branches": 16,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 4,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 200,
+        "best_fixed": 200,
+        "first_open": 200,
+        "fixed_timing": {
+          "0": 200,
+          "1": 200,
+          "2": 200,
+          "3": 200
+        },
+        "known_delivery": 200,
+        "known_market": 200,
+        "per_path": [
+          {
+            "adapt": 100,
+            "fixed_timing": {
+              "0": 100,
+              "1": 100,
+              "2": 100,
+              "3": 100
+            },
+            "known_delivery": 100,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 100,
+            "weight": 1
+          },
+          {
+            "adapt": 100,
+            "fixed_timing": {
+              "0": 100,
+              "1": 100,
+              "2": 100,
+              "3": 100
+            },
+            "known_delivery": 100,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 100,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": 200
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "renewal-14",
+      "rights": {
+        "answer_branches": 32,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 182,
+        "best_fixed": 182,
+        "first_open": 182,
+        "fixed_timing": {
+          "0": 182,
+          "1": 178,
+          "2": 154,
+          "3": 154
+        },
+        "known_delivery": 186,
+        "known_market": 183,
+        "per_path": [
+          {
+            "adapt": 92,
+            "fixed_timing": {
+              "0": 91,
+              "1": 92,
+              "2": 68,
+              "3": 68
+            },
+            "known_delivery": 92,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 68,
+            "weight": 1
+          },
+          {
+            "adapt": 91,
+            "fixed_timing": {
+              "0": 91,
+              "1": 86,
+              "2": 86,
+              "3": 86
+            },
+            "known_delivery": 94,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 86,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 154
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-30",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 780,
+        "best_fixed": 780,
+        "first_open": 780,
+        "fixed_timing": {
+          "0": 780,
+          "1": 714,
+          "2": 656,
+          "3": 615
+        },
+        "known_delivery": 780,
+        "known_market": 786,
+        "per_path": [
+          {
+            "adapt": 393,
+            "fixed_timing": {
+              "0": 393,
+              "1": 362,
+              "2": 263,
+              "3": 263
+            },
+            "known_delivery": 393,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 263,
+            "weight": 1
+          },
+          {
+            "adapt": 393,
+            "fixed_timing": {
+              "0": 387,
+              "1": 352,
+              "2": 393,
+              "3": 352
+            },
+            "known_delivery": 393,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 352,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 615
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "liquidity-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 552,
+        "best_fixed": 544,
+        "first_open": 544,
+        "fixed_timing": {
+          "0": 544,
+          "1": 514,
+          "2": 438,
+          "3": 400
+        },
+        "known_delivery": 552,
+        "known_market": 552,
+        "per_path": [
+          {
+            "adapt": 274,
+            "fixed_timing": {
+              "0": 272,
+              "1": 274,
+              "2": 160,
+              "3": 160
+            },
+            "known_delivery": 274,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 160,
+            "weight": 1
+          },
+          {
+            "adapt": 278,
+            "fixed_timing": {
+              "0": 272,
+              "1": 240,
+              "2": 278,
+              "3": 240
+            },
+            "known_delivery": 278,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 240,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": 400
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "collateral-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 964,
+        "best_fixed": 964,
+        "first_open": 964,
+        "fixed_timing": {
+          "0": 964,
+          "1": 954,
+          "2": 945,
+          "3": 945
+        },
+        "known_delivery": 964,
+        "known_market": 966,
+        "per_path": [
+          {
+            "adapt": 484,
+            "fixed_timing": {
+              "0": 482,
+              "1": 484,
+              "2": 475,
+              "3": 475
+            },
+            "known_delivery": 484,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 475,
+            "weight": 1
+          },
+          {
+            "adapt": 482,
+            "fixed_timing": {
+              "0": 482,
+              "1": 470,
+              "2": 470,
+              "3": 470
+            },
+            "known_delivery": 482,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 470,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 945
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-32",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -3690,
+        "best_fixed": -3690,
+        "first_open": -3690,
+        "fixed_timing": {
+          "0": -3690,
+          "1": -3690,
+          "2": -3690,
+          "3": -3690
+        },
+        "known_delivery": -3690,
+        "known_market": -3690,
+        "per_path": [
+          {
+            "adapt": -1845,
+            "fixed_timing": {
+              "0": -1845,
+              "1": -1845,
+              "2": -1845,
+              "3": -1845
+            },
+            "known_delivery": -1845,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1845,
+            "weight": 1
+          },
+          {
+            "adapt": -1845,
+            "fixed_timing": {
+              "0": -1845,
+              "1": -1845,
+              "2": -1845,
+              "3": -1845
+            },
+            "known_delivery": -1845,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1845,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -3690
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-25",
+      "rights": {
+        "answer_branches": 32,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": -2194,
+        "best_fixed": -2198,
+        "first_open": -2210,
+        "fixed_timing": {
+          "0": -2210,
+          "1": -2198,
+          "2": -2206,
+          "3": -2210
+        },
+        "known_delivery": -2194,
+        "known_market": -2194,
+        "per_path": [
+          {
+            "adapt": -1098,
+            "fixed_timing": {
+              "0": -1110,
+              "1": -1098,
+              "2": -1110,
+              "3": -1110
+            },
+            "known_delivery": -1098,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1110,
+            "weight": 1
+          },
+          {
+            "adapt": -1096,
+            "fixed_timing": {
+              "0": -1100,
+              "1": -1100,
+              "2": -1096,
+              "3": -1100
+            },
+            "known_delivery": -1096,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1100,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": -2210
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "collateral-14",
+      "rights": {
+        "answer_branches": 48,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 572,
+        "best_fixed": 572,
+        "first_open": 572,
+        "fixed_timing": {
+          "0": 572,
+          "1": 501,
+          "2": 445,
+          "3": 405
+        },
+        "known_delivery": 572,
+        "known_market": 575,
+        "per_path": [
+          {
+            "adapt": 291,
+            "fixed_timing": {
+              "0": 291,
+              "1": 257,
+              "2": 161,
+              "3": 161
+            },
+            "known_delivery": 291,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 161,
+            "weight": 1
+          },
+          {
+            "adapt": 284,
+            "fixed_timing": {
+              "0": 281,
+              "1": 244,
+              "2": 284,
+              "3": 244
+            },
+            "known_delivery": 284,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 244,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 405
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "renewal-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -3370,
+        "best_fixed": -3370,
+        "first_open": -3370,
+        "fixed_timing": {
+          "0": -3370,
+          "1": -3370,
+          "2": -3370,
+          "3": -3370
+        },
+        "known_delivery": -3370,
+        "known_market": -3370,
+        "per_path": [
+          {
+            "adapt": -1685,
+            "fixed_timing": {
+              "0": -1685,
+              "1": -1685,
+              "2": -1685,
+              "3": -1685
+            },
+            "known_delivery": -1685,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1685,
+            "weight": 1
+          },
+          {
+            "adapt": -1685,
+            "fixed_timing": {
+              "0": -1685,
+              "1": -1685,
+              "2": -1685,
+              "3": -1685
+            },
+            "known_delivery": -1685,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1685,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -3370
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-25",
+      "rights": {
+        "answer_branches": 48,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 12,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 286,
+        "best_fixed": 286,
+        "first_open": 286,
+        "fixed_timing": {
+          "0": 286,
+          "1": 230,
+          "2": 182,
+          "3": 158
+        },
+        "known_delivery": 286,
+        "known_market": 286,
+        "per_path": [
+          {
+            "adapt": 134,
+            "fixed_timing": {
+              "0": 134,
+              "1": 126,
+              "2": 54,
+              "3": 54
+            },
+            "known_delivery": 134,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 54,
+            "weight": 1
+          },
+          {
+            "adapt": 152,
+            "fixed_timing": {
+              "0": 152,
+              "1": 104,
+              "2": 128,
+              "3": 104
+            },
+            "known_delivery": 152,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 104,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 158
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-27",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 702,
+        "best_fixed": 702,
+        "first_open": 702,
+        "fixed_timing": {
+          "0": 702,
+          "1": 650,
+          "2": 554,
+          "3": 506
+        },
+        "known_delivery": 702,
+        "known_market": 702,
+        "per_path": [
+          {
+            "adapt": 348,
+            "fixed_timing": {
+              "0": 348,
+              "1": 347,
+              "2": 203,
+              "3": 203
+            },
+            "known_delivery": 348,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 203,
+            "weight": 1
+          },
+          {
+            "adapt": 354,
+            "fixed_timing": {
+              "0": 354,
+              "1": 303,
+              "2": 351,
+              "3": 303
+            },
+            "known_delivery": 354,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 303,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 506
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-32",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 864,
+        "best_fixed": 864,
+        "first_open": 864,
+        "fixed_timing": {
+          "0": 864,
+          "1": 859,
+          "2": 859,
+          "3": 859
+        },
+        "known_delivery": 865,
+        "known_market": 864,
+        "per_path": [
+          {
+            "adapt": 432,
+            "fixed_timing": {
+              "0": 432,
+              "1": 431,
+              "2": 431,
+              "3": 431
+            },
+            "known_delivery": 434,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 431,
+            "weight": 1
+          },
+          {
+            "adapt": 432,
+            "fixed_timing": {
+              "0": 432,
+              "1": 428,
+              "2": 428,
+              "3": 428
+            },
+            "known_delivery": 432,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 428,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 859
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "liquidity-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": -2236,
+        "best_fixed": -2236,
+        "first_open": -2236,
+        "fixed_timing": {
+          "0": -2236,
+          "1": -2236,
+          "2": -2236,
+          "3": -2236
+        },
+        "known_delivery": -2236,
+        "known_market": -2236,
+        "per_path": [
+          {
+            "adapt": -1116,
+            "fixed_timing": {
+              "0": -1116,
+              "1": -1116,
+              "2": -1116,
+              "3": -1116
+            },
+            "known_delivery": -1116,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1116,
+            "weight": 1
+          },
+          {
+            "adapt": -1120,
+            "fixed_timing": {
+              "0": -1120,
+              "1": -1120,
+              "2": -1120,
+              "3": -1120
+            },
+            "known_delivery": -1120,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1120,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -2236
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "collateral-14",
+      "rights": {
+        "answer_branches": 24,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 4,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 154,
+        "best_fixed": 154,
+        "first_open": 154,
+        "fixed_timing": {
+          "0": 154,
+          "1": -6,
+          "2": -6,
+          "3": -6
+        },
+        "known_delivery": 154,
+        "known_market": 154,
+        "per_path": [
+          {
+            "adapt": 77,
+            "fixed_timing": {
+              "0": 77,
+              "1": -3,
+              "2": -3,
+              "3": -3
+            },
+            "known_delivery": 77,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -3,
+            "weight": 1
+          },
+          {
+            "adapt": 77,
+            "fixed_timing": {
+              "0": 77,
+              "1": -3,
+              "2": -3,
+              "3": -3
+            },
+            "known_delivery": 77,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -3,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": -6
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "renewal-14",
+      "rights": {
+        "answer_branches": 32,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 504,
+        "best_fixed": 504,
+        "first_open": 504,
+        "fixed_timing": {
+          "0": 504,
+          "1": 445,
+          "2": 403,
+          "3": 370
+        },
+        "known_delivery": 504,
+        "known_market": 510,
+        "per_path": [
+          {
+            "adapt": 257,
+            "fixed_timing": {
+              "0": 257,
+              "1": 225,
+              "2": 150,
+              "3": 150
+            },
+            "known_delivery": 257,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 150,
+            "weight": 1
+          },
+          {
+            "adapt": 253,
+            "fixed_timing": {
+              "0": 247,
+              "1": 220,
+              "2": 253,
+              "3": 220
+            },
+            "known_delivery": 253,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 220,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 370
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "renewal-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -3370,
+        "best_fixed": -3370,
+        "first_open": -3370,
+        "fixed_timing": {
+          "0": -3370,
+          "1": -3370,
+          "2": -3370,
+          "3": -3370
+        },
+        "known_delivery": -3370,
+        "known_market": -3370,
+        "per_path": [
+          {
+            "adapt": -1685,
+            "fixed_timing": {
+              "0": -1685,
+              "1": -1685,
+              "2": -1685,
+              "3": -1685
+            },
+            "known_delivery": -1685,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1685,
+            "weight": 1
+          },
+          {
+            "adapt": -1685,
+            "fixed_timing": {
+              "0": -1685,
+              "1": -1685,
+              "2": -1685,
+              "3": -1685
+            },
+            "known_delivery": -1685,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1685,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -3370
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-25",
+      "rights": {
+        "answer_branches": 72,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 12,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 2172,
+        "best_fixed": 2172,
+        "first_open": 2172,
+        "fixed_timing": {
+          "0": 2172,
+          "1": 2116,
+          "2": 2107,
+          "3": 2107
+        },
+        "known_delivery": 2172,
+        "known_market": 2172,
+        "per_path": [
+          {
+            "adapt": 1086,
+            "fixed_timing": {
+              "0": 1086,
+              "1": 1066,
+              "2": 1057,
+              "3": 1057
+            },
+            "known_delivery": 1086,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 1057,
+            "weight": 1
+          },
+          {
+            "adapt": 1086,
+            "fixed_timing": {
+              "0": 1086,
+              "1": 1050,
+              "2": 1050,
+              "3": 1050
+            },
+            "known_delivery": 1086,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 1050,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 2107
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "liquidity-14",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 24,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 12
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 884,
+        "best_fixed": 884,
+        "first_open": 884,
+        "fixed_timing": {
+          "0": 884,
+          "1": 882,
+          "2": 879,
+          "3": 879
+        },
+        "known_delivery": 885,
+        "known_market": 886,
+        "per_path": [
+          {
+            "adapt": 444,
+            "fixed_timing": {
+              "0": 442,
+              "1": 444,
+              "2": 441,
+              "3": 441
+            },
+            "known_delivery": 444,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 441,
+            "weight": 1
+          },
+          {
+            "adapt": 442,
+            "fixed_timing": {
+              "0": 442,
+              "1": 438,
+              "2": 438,
+              "3": 438
+            },
+            "known_delivery": 442,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 438,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 879
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "collateral-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -3690,
+        "best_fixed": -3690,
+        "first_open": -3690,
+        "fixed_timing": {
+          "0": -3690,
+          "1": -3690,
+          "2": -3690,
+          "3": -3690
+        },
+        "known_delivery": -3690,
+        "known_market": -3690,
+        "per_path": [
+          {
+            "adapt": -1845,
+            "fixed_timing": {
+              "0": -1845,
+              "1": -1845,
+              "2": -1845,
+              "3": -1845
+            },
+            "known_delivery": -1845,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1845,
+            "weight": 1
+          },
+          {
+            "adapt": -1845,
+            "fixed_timing": {
+              "0": -1845,
+              "1": -1845,
+              "2": -1845,
+              "3": -1845
+            },
+            "known_delivery": -1845,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1845,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -3690
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-25",
+      "rights": {
+        "answer_branches": 48,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 8,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 650,
+        "best_fixed": 650,
+        "first_open": 650,
+        "fixed_timing": {
+          "0": 650,
+          "1": 650,
+          "2": 650,
+          "3": 650
+        },
+        "known_delivery": 650,
+        "known_market": 650,
+        "per_path": [
+          {
+            "adapt": 325,
+            "fixed_timing": {
+              "0": 325,
+              "1": 325,
+              "2": 325,
+              "3": 325
+            },
+            "known_delivery": 325,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 325,
+            "weight": 1
+          },
+          {
+            "adapt": 325,
+            "fixed_timing": {
+              "0": 325,
+              "1": 325,
+              "2": 325,
+              "3": 325
+            },
+            "known_delivery": 325,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 325,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": 650
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "collateral-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 902,
+        "best_fixed": 902,
+        "first_open": 902,
+        "fixed_timing": {
+          "0": 902,
+          "1": 895,
+          "2": 889,
+          "3": 889
+        },
+        "known_delivery": 902,
+        "known_market": 903,
+        "per_path": [
+          {
+            "adapt": 452,
+            "fixed_timing": {
+              "0": 451,
+              "1": 452,
+              "2": 446,
+              "3": 446
+            },
+            "known_delivery": 452,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 446,
+            "weight": 1
+          },
+          {
+            "adapt": 451,
+            "fixed_timing": {
+              "0": 451,
+              "1": 443,
+              "2": 443,
+              "3": 443
+            },
+            "known_delivery": 451,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 443,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 889
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "liquidity-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 2056,
+        "best_fixed": 2056,
+        "first_open": 2056,
+        "fixed_timing": {
+          "0": 2056,
+          "1": 1943,
+          "2": 1877,
+          "3": 1838
+        },
+        "known_delivery": 2056,
+        "known_market": 2056,
+        "per_path": [
+          {
+            "adapt": 1035,
+            "fixed_timing": {
+              "0": 1035,
+              "1": 984,
+              "2": 879,
+              "3": 879
+            },
+            "known_delivery": 1035,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 879,
+            "weight": 1
+          },
+          {
+            "adapt": 1021,
+            "fixed_timing": {
+              "0": 1021,
+              "1": 959,
+              "2": 998,
+              "3": 959
+            },
+            "known_delivery": 1021,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 959,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 1838
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "liquidity-14",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 869,
+        "best_fixed": 868,
+        "first_open": 868,
+        "fixed_timing": {
+          "0": 868,
+          "1": 825,
+          "2": 737,
+          "3": 693
+        },
+        "known_delivery": 870,
+        "known_market": 871,
+        "per_path": [
+          {
+            "adapt": 437,
+            "fixed_timing": {
+              "0": 437,
+              "1": 435,
+              "2": 303,
+              "3": 303
+            },
+            "known_delivery": 437,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 303,
+            "weight": 1
+          },
+          {
+            "adapt": 434,
+            "fixed_timing": {
+              "0": 431,
+              "1": 390,
+              "2": 434,
+              "3": 390
+            },
+            "known_delivery": 434,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 390,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": 693
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "collateral-13",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 216,
+        "best_fixed": 190,
+        "first_open": 180,
+        "fixed_timing": {
+          "0": 180,
+          "1": 190,
+          "2": 138,
+          "3": 112
+        },
+        "known_delivery": 216,
+        "known_market": 216,
+        "per_path": [
+          {
+            "adapt": 107,
+            "fixed_timing": {
+              "0": 90,
+              "1": 107,
+              "2": 29,
+              "3": 29
+            },
+            "known_delivery": 107,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 29,
+            "weight": 1
+          },
+          {
+            "adapt": 109,
+            "fixed_timing": {
+              "0": 90,
+              "1": 83,
+              "2": 109,
+              "3": 83
+            },
+            "known_delivery": 109,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 83,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": 112
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-27",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -3680,
+        "best_fixed": -3680,
+        "first_open": -3680,
+        "fixed_timing": {
+          "0": -3680,
+          "1": -3680,
+          "2": -3680,
+          "3": -3680
+        },
+        "known_delivery": -3680,
+        "known_market": -3680,
+        "per_path": [
+          {
+            "adapt": -1840,
+            "fixed_timing": {
+              "0": -1840,
+              "1": -1840,
+              "2": -1840,
+              "3": -1840
+            },
+            "known_delivery": -1840,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -1840,
+            "weight": 1
+          },
+          {
+            "adapt": -1840,
+            "fixed_timing": {
+              "0": -1840,
+              "1": -1840,
+              "2": -1840,
+              "3": -1840
+            },
+            "known_delivery": -1840,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -1840,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -3680
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-25",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 80,
+        "best_fixed": 80,
+        "first_open": 80,
+        "fixed_timing": {
+          "0": 80,
+          "1": 80,
+          "2": 80,
+          "3": 80
+        },
+        "known_delivery": 80,
+        "known_market": 80,
+        "per_path": [
+          {
+            "adapt": 40,
+            "fixed_timing": {
+              "0": 40,
+              "1": 40,
+              "2": 40,
+              "3": 40
+            },
+            "known_delivery": 40,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 40,
+            "weight": 1
+          },
+          {
+            "adapt": 40,
+            "fixed_timing": {
+              "0": 40,
+              "1": 40,
+              "2": 40,
+              "3": 40
+            },
+            "known_delivery": 40,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 40,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": 80
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "rebate-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 152,
+        "best_fixed": 133,
+        "first_open": 112,
+        "fixed_timing": {
+          "0": 112,
+          "1": 133,
+          "2": 95,
+          "3": 76
+        },
+        "known_delivery": 152,
+        "known_market": 152,
+        "per_path": [
+          {
+            "adapt": 74,
+            "fixed_timing": {
+              "0": 56,
+              "1": 74,
+              "2": 17,
+              "3": 17
+            },
+            "known_delivery": 74,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 17,
+            "weight": 1
+          },
+          {
+            "adapt": 78,
+            "fixed_timing": {
+              "0": 59,
+              "1": 59,
+              "2": 78,
+              "3": 59
+            },
+            "known_delivery": 78,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 59,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": 76
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "filing-frontier-27",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": 1899,
+        "best_fixed": 1869,
+        "first_open": 1869,
+        "fixed_timing": {
+          "0": 1869,
+          "1": 1867,
+          "2": 1815,
+          "3": 1783
+        },
+        "known_delivery": 1899,
+        "known_market": 1899,
+        "per_path": [
+          {
+            "adapt": 938,
+            "fixed_timing": {
+              "0": 936,
+              "1": 938,
+              "2": 854,
+              "3": 854
+            },
+            "known_delivery": 938,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 854,
+            "weight": 1
+          },
+          {
+            "adapt": 961,
+            "fixed_timing": {
+              "0": 933,
+              "1": 929,
+              "2": 961,
+              "3": 929
+            },
+            "known_delivery": 961,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 929,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": 1783
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "liquidity-14",
+      "rights": {
+        "answer_branches": 96,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 724,
+        "best_fixed": 724,
+        "first_open": 724,
+        "fixed_timing": {
+          "0": 724,
+          "1": 708,
+          "2": 705,
+          "3": 705
+        },
+        "known_delivery": 724,
+        "known_market": 724,
+        "per_path": [
+          {
+            "adapt": 362,
+            "fixed_timing": {
+              "0": 362,
+              "1": 358,
+              "2": 355,
+              "3": 355
+            },
+            "known_delivery": 364,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 355,
+            "weight": 1
+          },
+          {
+            "adapt": 362,
+            "fixed_timing": {
+              "0": 362,
+              "1": 350,
+              "2": 350,
+              "3": 350
+            },
+            "known_delivery": 362,
+            "pre_release_purchases": 16,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 350,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 32,
+        "wait": 705
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 2,
+      "layout": "liquidity-13",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 8,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 4
+      },
+      "scope": "briefed",
+      "seed": 18
+    },
+    {
+      "bounds": {
+        "adapt": -1130,
+        "best_fixed": -1130,
+        "first_open": -1130,
+        "fixed_timing": {
+          "0": -1130,
+          "1": -1130,
+          "2": -1130,
+          "3": -1130
+        },
+        "known_delivery": -1130,
+        "known_market": -1130,
+        "per_path": [
+          {
+            "adapt": -568,
+            "fixed_timing": {
+              "0": -568,
+              "1": -568,
+              "2": -568,
+              "3": -568
+            },
+            "known_delivery": -568,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": -568,
+            "weight": 1
+          },
+          {
+            "adapt": -562,
+            "fixed_timing": {
+              "0": -562,
+              "1": -562,
+              "2": -562,
+              "3": -562
+            },
+            "known_delivery": -562,
+            "pre_release_purchases": 0,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": -562,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 0,
+        "wait": -1130
+      },
+      "depths": {
+        "2": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "rebate-12",
+      "rights": {
+        "answer_branches": 72,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 12,
+        "states_with_new_action": 0
+      },
+      "scope": "full",
+      "seed": 19
+    },
+    {
+      "bounds": {
+        "adapt": 816,
+        "best_fixed": 814,
+        "first_open": 812,
+        "fixed_timing": {
+          "0": 812,
+          "1": 814,
+          "2": 810,
+          "3": 808
+        },
+        "known_delivery": 816,
+        "known_market": 816,
+        "per_path": [
+          {
+            "adapt": 407,
+            "fixed_timing": {
+              "0": 406,
+              "1": 407,
+              "2": 401,
+              "3": 401
+            },
+            "known_delivery": 407,
+            "pre_release_purchases": 12,
+            "rounds": [
+              0,
+              1,
+              3
+            ],
+            "wait": 401,
+            "weight": 1
+          },
+          {
+            "adapt": 409,
+            "fixed_timing": {
+              "0": 407,
+              "1": 407,
+              "2": 409,
+              "3": 407
+            },
+            "known_delivery": 409,
+            "pre_release_purchases": 4,
+            "rounds": [
+              0,
+              2,
+              3
+            ],
+            "wait": 407,
+            "weight": 1
+          }
+        ],
+        "pre_release_purchases": 16,
+        "wait": 808
+      },
+      "depths": {
+        "1": 3,
+        "None": 1
+      },
+      "fee": 1,
+      "layout": "filing-frontier-32",
+      "rights": {
+        "answer_branches": 64,
+        "branches_with_new_action": 0,
+        "branches_with_new_action_3": 0,
+        "states": 16,
+        "states_with_new_action": 0
+      },
+      "scope": "briefed",
+      "seed": 19
+    }
+  ],
+  "summary": {
+    "briefed": {
+      "answer_branches": 2608,
+      "beyond_both": 15,
+      "beyond_both_cases": 5,
+      "branches_with_new_action": 240,
+      "branches_with_new_action_3": 0,
+      "groups": 48,
+      "purchase": 853,
+      "states": 652,
+      "states_with_new_action": 120,
+      "timing": 15
+    },
+    "full": {
+      "answer_branches": 3912,
+      "beyond_both": 218,
+      "beyond_both_cases": 14,
+      "branches_with_new_action": 0,
+      "branches_with_new_action_3": 0,
+      "groups": 48,
+      "purchase": 5806,
+      "states": 652,
+      "states_with_new_action": 0,
+      "timing": 218
+    }
+  }
+}

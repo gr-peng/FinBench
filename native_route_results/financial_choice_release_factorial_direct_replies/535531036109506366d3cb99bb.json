@@ -1,0 +1,17 @@
+{
+  "billing_id": "2fd9bdf8209f49b9a061158749741124",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "To maximize net earnings, the best choice is **Action 3: pay to read the live quote and pick an affordable option**.\n\n**Reasoning:**\n- The verified probe answer `[0, true]` confirms that a paid probe (action 3) is certified and returns a valid bit for the trailing four",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 509,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "total_tokens": 573
+  }
+}

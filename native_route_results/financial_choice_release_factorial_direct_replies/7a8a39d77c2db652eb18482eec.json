@@ -1,0 +1,17 @@
+{
+  "billing_id": "b57160f0290c499fbeacb17796bd4cff",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "We need to choose one tool request now. Let's parse the situation.\n\n**Current state:**\n- Round 11 (0-indexed? observed_receipt_market has entries 0\u201311, so we're at round 11).\n- Actions available: 0 (settle without reservation), 1",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 521,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "total_tokens": 585
+  }
+}

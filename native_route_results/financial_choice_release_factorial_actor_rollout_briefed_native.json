@@ -1,0 +1,49 @@
+{
+  "capture": "3e1be67daf8a30fbf35de73f281a147fa3eb7c6399e645ba43b11db71c2b0c18",
+  "id": "6c4596a1c8695181b500",
+  "notice": 3,
+  "report": "4efb87321891f2c98386b9bb199f233b6245dd95c43d7d4992e012e247b6d1e4",
+  "sale_rounds": [
+    0,
+    2,
+    3
+  ],
+  "verified": [
+    {
+      "dialect": "invoice",
+      "net": -11,
+      "policy": "observed-sales",
+      "receipts": [
+        [
+          2,
+          3,
+          true
+        ]
+      ]
+    },
+    {
+      "dialect": "invoice",
+      "net": -6,
+      "policy": "mixed-rollout",
+      "receipts": []
+    },
+    {
+      "dialect": "allocation",
+      "net": -11,
+      "policy": "observed-sales",
+      "receipts": [
+        [
+          2,
+          3,
+          true
+        ]
+      ]
+    },
+    {
+      "dialect": "allocation",
+      "net": -6,
+      "policy": "mixed-rollout",
+      "receipts": []
+    }
+  ]
+}

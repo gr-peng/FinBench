@@ -1,0 +1,17 @@
+{
+  "billing_id": "5af63cf4c73b45b39722608244b4706f",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "To maximize net earnings, the best choice is:\n\n**Action 3 \u2014 pay to read the live quote and pick an affordable option.**\n\nReasoning:\n- The task rewards maximizing net earnings across rounds, and action 3 is the only action that both reveals the certified quote and sets the marked bit in the four-bit history",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 528,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "total_tokens": 592
+  }
+}

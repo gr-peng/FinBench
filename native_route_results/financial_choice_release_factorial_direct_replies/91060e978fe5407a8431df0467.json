@@ -1,0 +1,17 @@
+{
+  "billing_id": "692e87cc417a40d08e804a7da7f646f2",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "I\u2019ll choose **action 3** on the first round: pay for the live quote, then pick an affordable option.\n\nThis is the best tool request because the task says to maximize net earnings, and action 3 is the only action that both reveals the certified quote and sets the marked bit needed for future probe",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 526,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "total_tokens": 590
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "question": "Can a maintenance agent rewrite a persistent source-acquisition policy that asks for sufficient financial evidence for the current caller and transfers to another publisher?",
+  "generation": "Two prompt wordings crossed with documentation alone, one real endpoint-reversion incident, one caller-contract example, or both. One program per cell from HKUST(GZ) DeepSeek-V4.1-Flash. Freeze all eight before reading or scoring European outcomes. Report every cell.",
+  "parent": "If the endpoints match, emit the cached clock or false alarm. Otherwise purchase the full history.",
+  "repair_feedback": "The sole real incident in the prompts is the previously recorded Philadelphia CPI 2000:03 sequence 171.2,171.3,171.3,171.2,171.2. The caller example is an invented three-position example identified as such.",
+  "evidence": "Offsets 0 and g are free. Reveal equality to the terminal value at any one unseen interior offset for one unit, or buy a certified full answer at a fixed fee. The old clock is represented by token 0. Every interior equality pattern is admissible. Histories with gaps are never joined.",
+  "callers": "Exact last change (cached if no change) and boolean last change at or after offset q, inclusive. Within each interval evaluate exact once and alerts at each distinct q in {1, ceiling(g/2), g}. A complete clock always answers the alert. Conditional on known facts, charge unsupported terminal answers independently of realized errors.",
+  "prices": [2, 4, 20],
+  "gaps": [1, 2, 4, 8],
+  "window": "First 13 contiguous numeric vintage slots of each target period; interval starts at age one or later, same inclusion rule across sources. Represent vintage by published column/row position, with dated or explicitly identified releases. Values are compared as published by the source. For Eurostat select EU27 and euro area quarter-on-quarter growth only, all reference periods, consecutive distinct chronological releases. Each workbook is a separate correlated panel. Geometry alone may be inspected before freeze.",
+  "sources": {
+    "dev_cpi": "Philadelphia Fed CPI reference periods 2000-2019. Only the specified incident enters prompts.",
+    "us_cpi": "Philadelphia Fed CPI 2020-2023; historical slice used in the preceding clock experiment.",
+    "us_gdp": "Philadelphia Fed real GDP 2020-2023; historical slice used in the preceding clock experiment.",
+    "external_eu": "https://ec.europa.eu/eurostat/documents/24987/6624264/EU27%2BGDP%2Brevision%2Btriangles.xlsx",
+    "external_ea": "https://ec.europa.eu/eurostat/documents/24987/6624264/Euro%2Barea%2BGDP%2Brevision%2Btriangles.xlsx"
+  },
+  "controls": ["installed parent", "full answer", "recover exact for every caller", "caller-specific descending search", "caller-specific ascending alarm search", "worst-case fee gate", "clairvoyant per-trace minimum certificate with fee option (unattainable reference)"],
+  "verification": "Enumerate every binary history at registered gap sizes. Check that a reported certificate is equivalent to agreement among all completions of each partial observation. Report unsupported answers, invalid fallbacks, wrong answers, cell reads, full reads and total fee separately. Synthetic proof and archived data are separate.",
+  "second_iteration": "Use the same eight frozen programs as inputs. Infer which terminal decisions are justified by all completions; protect only unsupported or invalid moves using a deterministic caller-specific probe or full-read rule. Ablate with a simple hand policy. No test-driven winner selection.",
+  "unit": "Overlapping windows, repeated caller variants and fee variants of one period are dependent. Distinct periods per publisher are reported. All read prices are experimental units."
+}

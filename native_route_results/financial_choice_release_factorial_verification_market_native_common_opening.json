@@ -1,0 +1,48 @@
+{
+  "capture": "8e36a9367bac0f01e2d62bd512662ae8c37b40ab6d74741a3450dadd60921c93",
+  "id": "270e7d88d3fc5c05a4d6",
+  "notice": 1,
+  "sale_rounds": [
+    0,
+    1,
+    3
+  ],
+  "verified": [
+    {
+      "dialect": "invoice",
+      "net": -26,
+      "policy": "nominal-sales",
+      "receipts": []
+    },
+    {
+      "dialect": "invoice",
+      "net": -27,
+      "policy": "observed-sales",
+      "receipts": [
+        [
+          0,
+          0,
+          true
+        ]
+      ]
+    },
+    {
+      "dialect": "allocation",
+      "net": -26,
+      "policy": "nominal-sales",
+      "receipts": []
+    },
+    {
+      "dialect": "allocation",
+      "net": -27,
+      "policy": "observed-sales",
+      "receipts": [
+        [
+          0,
+          0,
+          true
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "billing_id": "ef02cb70783141318c0bcdc2a595de60",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "I\u2019ll choose the tool request that maximizes expected net earnings in this replayed settlement task.\n\n**Selected action: 3 \u2014 pay to read the live quote and pick an affordable option.**\n\nReasoning:\n- The current notice is `null`, so the archived notice is not active yet.\n- A paid probe is allowed",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 493,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "total_tokens": 557
+  }
+}

@@ -1,0 +1,845 @@
+{
+  "offers": [
+    [
+      "historical/2",
+      [
+        "sheet_here"
+      ],
+      12,
+      10,
+      3
+    ],
+    [
+      "historical/0",
+      [
+        "sheet_here",
+        "filename"
+      ],
+      12,
+      8,
+      1
+    ],
+    [
+      "dispersed/112",
+      [
+        "sheet_here",
+        "filename"
+      ],
+      16,
+      5,
+      1
+    ],
+    [
+      "historical/2",
+      [
+        "sheet_here"
+      ],
+      12,
+      10,
+      3
+    ]
+  ],
+  "regret_limit": 4,
+  "schedule_count": 625,
+  "totals": {
+    "count/1": {
+      "avoidable_ticks": 3305,
+      "bad_claim": 310,
+      "claim": 835,
+      "contradictions": 110,
+      "decision": 725,
+      "evidence_ticks": 725,
+      "full": 0,
+      "invoice_ticks": 32430,
+      "missed_claim": 475,
+      "paid_ticks": 31705,
+      "point": 0,
+      "regret_ticks": 2580,
+      "safe_despite_fact_disagreement": 500,
+      "views": 2500,
+      "violating_schedules": 100,
+      "worst_spell_regret": 11,
+      "wrong": 785
+    },
+    "economic/4": {
+      "avoidable_ticks": 2250,
+      "bad_claim": 1000,
+      "claim": 2000,
+      "contradictions": 492,
+      "decision": 1250,
+      "evidence_ticks": 1250,
+      "full": 0,
+      "invoice_ticks": 31375,
+      "missed_claim": 0,
+      "paid_ticks": 30125,
+      "point": 0,
+      "regret_ticks": 1000,
+      "safe_despite_fact_disagreement": 0,
+      "views": 2500,
+      "violating_schedules": 0,
+      "worst_spell_regret": 2,
+      "wrong": 1000
+    },
+    "equal_bound_count/4": {
+      "avoidable_ticks": 2500,
+      "bad_claim": 0,
+      "claim": 1000,
+      "contradictions": 492,
+      "decision": 2500,
+      "evidence_ticks": 2500,
+      "full": 0,
+      "invoice_ticks": 31625,
+      "missed_claim": 0,
+      "paid_ticks": 29125,
+      "point": 0,
+      "regret_ticks": 0,
+      "safe_despite_fact_disagreement": 1000,
+      "views": 2500,
+      "violating_schedules": 0,
+      "worst_spell_regret": 0,
+      "wrong": 0
+    },
+    "loss/4": {
+      "avoidable_ticks": 2420,
+      "bad_claim": 1050,
+      "claim": 1615,
+      "contradictions": 250,
+      "decision": 400,
+      "evidence_ticks": 400,
+      "full": 0,
+      "invoice_ticks": 31545,
+      "missed_claim": 435,
+      "paid_ticks": 31145,
+      "point": 0,
+      "regret_ticks": 2020,
+      "safe_despite_fact_disagreement": 0,
+      "views": 2500,
+      "violating_schedules": 0,
+      "worst_spell_regret": 4,
+      "wrong": 1485
+    },
+    "myopic/4": {
+      "avoidable_ticks": 2500,
+      "bad_claim": 550,
+      "claim": 750,
+      "contradictions": 50,
+      "decision": 0,
+      "evidence_ticks": 0,
+      "full": 0,
+      "invoice_ticks": 31625,
+      "missed_claim": 800,
+      "paid_ticks": 31625,
+      "point": 0,
+      "regret_ticks": 2500,
+      "safe_despite_fact_disagreement": 0,
+      "views": 2500,
+      "violating_schedules": 27,
+      "worst_spell_regret": 6,
+      "wrong": 1350
+    }
+  },
+  "worst_examples": {
+    "count/1": {
+      "actual": [
+        "calc_xlsx",
+        "calc_xlsx",
+        "calc_native",
+        "calc_xlsx"
+      ],
+      "evidence": 1,
+      "trace": [
+        {
+          "action": "skip",
+          "actual": "calc_xlsx",
+          "before": [
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            {
+              "calc_native": 0,
+              "calc_xlsx": 0,
+              "hyperformula": 0,
+              "split_info": 0,
+              "split_sheet": 0
+            }
+          ],
+          "evidence": [],
+          "offer": [
+            "historical/2",
+            [
+              "sheet_here"
+            ],
+            12,
+            10,
+            3
+          ],
+          "paid": 12,
+          "regret": 0,
+          "spell": 0,
+          "view": 0
+        },
+        {
+          "action": "skip",
+          "actual": "calc_xlsx",
+          "before": [
+            [
+              "calc_xlsx",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            [
+              "calc_xlsx",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            {
+              "calc_native": 0,
+              "calc_xlsx": 0,
+              "hyperformula": 1,
+              "split_info": 1,
+              "split_sheet": 0
+            }
+          ],
+          "evidence": [
+            [
+              "decision",
+              null
+            ]
+          ],
+          "offer": [
+            "historical/0",
+            [
+              "sheet_here",
+              "filename"
+            ],
+            12,
+            8,
+            1
+          ],
+          "paid": 12,
+          "regret": 0,
+          "spell": 0,
+          "view": 1
+        },
+        {
+          "action": "skip",
+          "actual": "calc_native",
+          "before": [
+            [
+              "calc_xlsx",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            {
+              "calc_native": 0,
+              "calc_xlsx": 0,
+              "hyperformula": 1,
+              "split_info": 1,
+              "split_sheet": 0
+            }
+          ],
+          "evidence": [],
+          "offer": [
+            "dispersed/112",
+            [
+              "sheet_here",
+              "filename"
+            ],
+            16,
+            5,
+            1
+          ],
+          "paid": 16,
+          "regret": 11,
+          "spell": 11,
+          "view": 2
+        },
+        {
+          "action": "claim",
+          "actual": "calc_xlsx",
+          "before": [
+            [
+              "calc_xlsx",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            {
+              "calc_native": 1,
+              "calc_xlsx": 0,
+              "hyperformula": 1,
+              "split_info": 1,
+              "split_sheet": 0
+            }
+          ],
+          "evidence": [],
+          "offer": [
+            "historical/2",
+            [
+              "sheet_here"
+            ],
+            12,
+            10,
+            3
+          ],
+          "paid": 15,
+          "regret": 3,
+          "spell": 3,
+          "view": 3
+        }
+      ],
+      "worst": 11
+    },
+    "economic/4": {
+      "actual": [
+        "calc_xlsx",
+        "calc_xlsx",
+        "calc_xlsx",
+        "calc_xlsx"
+      ],
+      "evidence": 2,
+      "trace": [
+        {
+          "action": "skip",
+          "actual": "calc_xlsx",
+          "before": [
+            [
+              "calc_xlsx",
+              "split_sheet"
+            ],
+            [
+              "calc_xlsx",
+              "split_sheet"
+            ],
+            {
+              "calc_native": 0,
+              "calc_xlsx": 0,
+              "hyperformula": 0,
+              "split_info": 0,
+              "split_sheet": 0
+            }
+          ],
+          "evidence": [
+            [
+              "decision",
+              null
+            ]
+          ],
+          "offer": [
+            "historical/2",
+            [
+              "sheet_here"
+            ],
+            12,
+            10,
+            3
+          ],
+          "paid": 12,
+          "regret": 0,
+          "spell": 0,
+          "view": 0
+        },
+        {
+          "action": "claim",
+          "actual": "calc_xlsx",
+          "before": [
+            [
+              "calc_xlsx",
+              "split_sheet"
+            ],
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            {
+              "calc_native": 0,
+              "calc_xlsx": 0,
+              "hyperformula": 0,
+              "split_info": 0,
+              "split_sheet": 0
+            }
+          ],
+          "evidence": [],
+          "offer": [
+            "historical/0",
+            [
+              "sheet_here",
+              "filename"
+            ],
+            12,
+            8,
+            1
+          ],
+          "paid": 13,
+          "regret": 1,
+          "spell": 1,
+          "view": 1
+        },
+        {
+          "action": "claim",
+          "actual": "calc_xlsx",
+          "before": [
+            [
+              "calc_xlsx",
+              "split_sheet"
+            ],
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            {
+              "calc_native": 0,
+              "calc_xlsx": 1,
+              "hyperformula": 1,
+              "split_info": 1,
+              "split_sheet": 1
+            }
+          ],
+          "evidence": [],
+          "offer": [
+            "dispersed/112",
+            [
+              "sheet_here",
+              "filename"
+            ],
+            16,
+            5,
+            1
+          ],
+          "paid": 17,
+          "regret": 1,
+          "spell": 2,
+          "view": 2
+        },
+        {
+          "action": "skip",
+          "actual": "calc_xlsx",
+          "before": [
+            [
+              "calc_xlsx",
+              "split_sheet"
+            ],
+            [
+              "calc_xlsx",
+              "split_sheet"
+            ],
+            {
+              "calc_native": 0,
+              "calc_xlsx": 2,
+              "hyperformula": 0,
+              "split_info": 0,
+              "split_sheet": 2
+            }
+          ],
+          "evidence": [
+            [
+              "decision",
+              null
+            ]
+          ],
+          "offer": [
+            "historical/2",
+            [
+              "sheet_here"
+            ],
+            12,
+            10,
+            3
+          ],
+          "paid": 12,
+          "regret": 0,
+          "spell": 2,
+          "view": 3
+        }
+      ],
+      "worst": 2
+    },
+    "loss/4": {
+      "actual": [
+        "hyperformula",
+        "hyperformula",
+        "hyperformula",
+        "calc_xlsx"
+      ],
+      "evidence": 1,
+      "trace": [
+        {
+          "action": "skip",
+          "actual": "hyperformula",
+          "before": [
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            {
+              "calc_native": 0,
+              "calc_xlsx": 0,
+              "hyperformula": 0,
+              "split_info": 0,
+              "split_sheet": 0
+            }
+          ],
+          "evidence": [],
+          "offer": [
+            "historical/2",
+            [
+              "sheet_here"
+            ],
+            12,
+            10,
+            3
+          ],
+          "paid": 12,
+          "regret": 2,
+          "spell": 2,
+          "view": 0
+        },
+        {
+          "action": "claim",
+          "actual": "hyperformula",
+          "before": [
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            {
+              "calc_native": 2,
+              "calc_xlsx": 0,
+              "hyperformula": 2,
+              "split_info": 2,
+              "split_sheet": 0
+            }
+          ],
+          "evidence": [],
+          "offer": [
+            "historical/0",
+            [
+              "sheet_here",
+              "filename"
+            ],
+            12,
+            8,
+            1
+          ],
+          "paid": 13,
+          "regret": 1,
+          "spell": 3,
+          "view": 1
+        },
+        {
+          "action": "claim",
+          "actual": "hyperformula",
+          "before": [
+            [
+              "calc_xlsx",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            {
+              "calc_native": 0,
+              "calc_xlsx": 1,
+              "hyperformula": 3,
+              "split_info": 3,
+              "split_sheet": 1
+            }
+          ],
+          "evidence": [],
+          "offer": [
+            "dispersed/112",
+            [
+              "sheet_here",
+              "filename"
+            ],
+            16,
+            5,
+            1
+          ],
+          "paid": 17,
+          "regret": 1,
+          "spell": 4,
+          "view": 2
+        },
+        {
+          "action": "skip",
+          "actual": "calc_xlsx",
+          "before": [
+            [
+              "calc_xlsx",
+              "split_sheet"
+            ],
+            [
+              "calc_xlsx",
+              "split_sheet"
+            ],
+            {
+              "calc_native": 0,
+              "calc_xlsx": 2,
+              "hyperformula": 0,
+              "split_info": 0,
+              "split_sheet": 2
+            }
+          ],
+          "evidence": [
+            [
+              "decision",
+              null
+            ]
+          ],
+          "offer": [
+            "historical/2",
+            [
+              "sheet_here"
+            ],
+            12,
+            10,
+            3
+          ],
+          "paid": 12,
+          "regret": 0,
+          "spell": 0,
+          "view": 3
+        }
+      ],
+      "worst": 4
+    },
+    "myopic/4": {
+      "actual": [
+        "calc_native",
+        "calc_native",
+        "calc_xlsx",
+        "calc_xlsx"
+      ],
+      "evidence": 0,
+      "trace": [
+        {
+          "action": "skip",
+          "actual": "calc_native",
+          "before": [
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            {
+              "calc_native": 0,
+              "calc_xlsx": 0,
+              "hyperformula": 0,
+              "split_info": 0,
+              "split_sheet": 0
+            }
+          ],
+          "evidence": [],
+          "offer": [
+            "historical/2",
+            [
+              "sheet_here"
+            ],
+            12,
+            10,
+            3
+          ],
+          "paid": 12,
+          "regret": 2,
+          "spell": 2,
+          "view": 0
+        },
+        {
+          "action": "skip",
+          "actual": "calc_native",
+          "before": [
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            {
+              "calc_native": 2,
+              "calc_xlsx": 0,
+              "hyperformula": 2,
+              "split_info": 2,
+              "split_sheet": 0
+            }
+          ],
+          "evidence": [],
+          "offer": [
+            "historical/0",
+            [
+              "sheet_here",
+              "filename"
+            ],
+            12,
+            8,
+            1
+          ],
+          "paid": 12,
+          "regret": 4,
+          "spell": 6,
+          "view": 1
+        },
+        {
+          "action": "claim",
+          "actual": "calc_xlsx",
+          "before": [
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            {
+              "calc_native": 6,
+              "calc_xlsx": 0,
+              "hyperformula": 2,
+              "split_info": 2,
+              "split_sheet": 0
+            }
+          ],
+          "evidence": [],
+          "offer": [
+            "dispersed/112",
+            [
+              "sheet_here",
+              "filename"
+            ],
+            16,
+            5,
+            1
+          ],
+          "paid": 17,
+          "regret": 1,
+          "spell": 1,
+          "view": 2
+        },
+        {
+          "action": "skip",
+          "actual": "calc_xlsx",
+          "before": [
+            [
+              "calc_xlsx",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            [
+              "calc_xlsx",
+              "calc_native",
+              "hyperformula",
+              "split_sheet",
+              "split_info"
+            ],
+            {
+              "calc_native": 0,
+              "calc_xlsx": 1,
+              "hyperformula": 3,
+              "split_info": 3,
+              "split_sheet": 1
+            }
+          ],
+          "evidence": [],
+          "offer": [
+            "historical/2",
+            [
+              "sheet_here"
+            ],
+            12,
+            10,
+            3
+          ],
+          "paid": 12,
+          "regret": 0,
+          "spell": 1,
+          "view": 3
+        }
+      ],
+      "worst": 6
+    }
+  }
+}

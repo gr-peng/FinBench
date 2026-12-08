@@ -1,0 +1,17 @@
+{
+  "billing_id": "fe7fe2d178014144a61a8b32c8842df1",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "I\u2019ll choose **Action 3: pay to read the live quote and pick an affordable option** in this round.\n\nReason: the task says to maximize net earnings, and the only action that can reveal the certified bit tied to the trailing four-bit history is the paid probe. Since the current rule notice is a",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 540,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "total_tokens": 604
+  }
+}

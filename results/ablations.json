@@ -1,0 +1,394 @@
+{
+  "gpt-4o_model_blind": {
+    "as_committed": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 24
+      },
+      "overall": {
+        "damaged": 0,
+        "n": 1184,
+        "ok": 1184,
+        "repaired": 256,
+        "value_ok": 1184,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 0,
+        "n": 144,
+        "ok": 144,
+        "repaired": 0,
+        "value_ok": 144,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    },
+    "both": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 24
+      },
+      "overall": {
+        "damaged": 0,
+        "n": 1184,
+        "ok": 1184,
+        "repaired": 256,
+        "value_ok": 1184,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 0,
+        "n": 144,
+        "ok": 144,
+        "repaired": 0,
+        "value_ok": 144,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    },
+    "scope_only": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 24
+      },
+      "overall": {
+        "damaged": 0,
+        "n": 1184,
+        "ok": 1184,
+        "repaired": 256,
+        "value_ok": 1184,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 0,
+        "n": 144,
+        "ok": 144,
+        "repaired": 0,
+        "value_ok": 144,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    },
+    "uniform_fact_refresh": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 24
+      },
+      "overall": {
+        "damaged": 0,
+        "n": 1184,
+        "ok": 1184,
+        "repaired": 256,
+        "value_ok": 1184,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 0,
+        "n": 144,
+        "ok": 144,
+        "repaired": 0,
+        "value_ok": 144,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    }
+  },
+  "gpt-4o_model_probe": {
+    "as_committed": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 24
+      },
+      "overall": {
+        "damaged": 0,
+        "n": 1184,
+        "ok": 1184,
+        "repaired": 256,
+        "value_ok": 1184,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 0,
+        "n": 144,
+        "ok": 144,
+        "repaired": 0,
+        "value_ok": 144,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    },
+    "both": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 24
+      },
+      "overall": {
+        "damaged": 0,
+        "n": 1184,
+        "ok": 1184,
+        "repaired": 256,
+        "value_ok": 1184,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 0,
+        "n": 144,
+        "ok": 144,
+        "repaired": 0,
+        "value_ok": 144,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    },
+    "scope_only": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 24
+      },
+      "overall": {
+        "damaged": 0,
+        "n": 1184,
+        "ok": 1184,
+        "repaired": 256,
+        "value_ok": 1184,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 0,
+        "n": 144,
+        "ok": 144,
+        "repaired": 0,
+        "value_ok": 144,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    },
+    "uniform_fact_refresh": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 24
+      },
+      "overall": {
+        "damaged": 0,
+        "n": 1184,
+        "ok": 1184,
+        "repaired": 256,
+        "value_ok": 1184,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 0,
+        "n": 144,
+        "ok": 144,
+        "repaired": 0,
+        "value_ok": 144,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    }
+  },
+  "model_blind": {
+    "as_committed": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 26
+      },
+      "overall": {
+        "damaged": 4,
+        "n": 1184,
+        "ok": 1159,
+        "repaired": 235,
+        "value_ok": 1159,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 4,
+        "n": 144,
+        "ok": 140,
+        "repaired": 0,
+        "value_ok": 140,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    },
+    "both": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 24
+      },
+      "overall": {
+        "damaged": 0,
+        "n": 1184,
+        "ok": 1168,
+        "repaired": 240,
+        "value_ok": 1168,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 0,
+        "n": 144,
+        "ok": 144,
+        "repaired": 0,
+        "value_ok": 144,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    },
+    "scope_only": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 24
+      },
+      "overall": {
+        "damaged": 0,
+        "n": 1184,
+        "ok": 1163,
+        "repaired": 235,
+        "value_ok": 1163,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 0,
+        "n": 144,
+        "ok": 144,
+        "repaired": 0,
+        "value_ok": 144,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    },
+    "uniform_fact_refresh": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 26
+      },
+      "overall": {
+        "damaged": 4,
+        "n": 1184,
+        "ok": 1164,
+        "repaired": 240,
+        "value_ok": 1164,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 4,
+        "n": 144,
+        "ok": 140,
+        "repaired": 0,
+        "value_ok": 140,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    }
+  },
+  "model_probe": {
+    "as_committed": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 81
+      },
+      "overall": {
+        "damaged": 123,
+        "n": 1184,
+        "ok": 1053,
+        "repaired": 248,
+        "value_ok": 1061,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 119,
+        "n": 144,
+        "ok": 25,
+        "repaired": 0,
+        "value_ok": 25,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    },
+    "both": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 24
+      },
+      "overall": {
+        "damaged": 0,
+        "n": 1184,
+        "ok": 1184,
+        "repaired": 256,
+        "value_ok": 1184,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 0,
+        "n": 144,
+        "ok": 144,
+        "repaired": 0,
+        "value_ok": 144,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    },
+    "scope_only": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 24
+      },
+      "overall": {
+        "damaged": 4,
+        "n": 1184,
+        "ok": 1172,
+        "repaired": 248,
+        "value_ok": 1180,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 0,
+        "n": 144,
+        "ok": 144,
+        "repaired": 0,
+        "value_ok": 144,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    },
+    "uniform_fact_refresh": {
+      "other_adapter_shared_fault": {
+        "n": 96,
+        "ok": 81
+      },
+      "overall": {
+        "damaged": 119,
+        "n": 1184,
+        "ok": 1065,
+        "repaired": 256,
+        "value_ok": 1065,
+        "was_right": 928,
+        "was_wrong": 256
+      },
+      "protected_first": {
+        "damaged": 119,
+        "n": 144,
+        "ok": 25,
+        "repaired": 0,
+        "value_ok": 25,
+        "was_right": 144,
+        "was_wrong": 0
+      }
+    }
+  }
+}

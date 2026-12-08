@@ -1,0 +1,1279 @@
+{
+  "arms": [
+    "menu-diff",
+    "menu-diff-with-recommendation"
+  ],
+  "captures": [
+    "73e1413bbc0c59bb12846d496a83d6ac4f0b65848625e785facedc7551df3200",
+    "413a6ee4e19ca6c71fe3e485aac7882d6a545fddfb40453f712d1d185163b3d6"
+  ],
+  "endpoint": "valid model proposal in the new subset, guard agreement, invalid proposal",
+  "inclusion": "first receipt-expanded menu on the common early-model and early-delegate prefix",
+  "snapshots": [
+    {
+      "arrival": 0,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "liquidity-14",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 0,
+        "stage": "receipt"
+      },
+      "task": "cc505c976aa000a53ff7",
+      "weight": 1
+    },
+    {
+      "arrival": 0,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "liquidity-14",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 0,
+        "stage": "receipt"
+      },
+      "task": "cc505c976aa000a53ff7",
+      "weight": 1
+    },
+    {
+      "arrival": 1,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "liquidity-14",
+      "new_actions": [
+        0,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 0
+        },
+        "round": 2,
+        "stage": "receipt"
+      },
+      "task": "cc505c976aa000a53ff7",
+      "weight": 1
+    },
+    {
+      "arrival": 2,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "liquidity-14",
+      "new_actions": [
+        0,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 0
+        },
+        "round": 2,
+        "stage": "receipt"
+      },
+      "task": "cc505c976aa000a53ff7",
+      "weight": 2
+    },
+    {
+      "arrival": 1,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "collateral-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 2,
+        "stage": "turn"
+      },
+      "task": "ecf62bc67e582c538fbe",
+      "weight": 1
+    },
+    {
+      "arrival": 2,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "collateral-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 2,
+        "stage": "turn"
+      },
+      "task": "ecf62bc67e582c538fbe",
+      "weight": 2
+    },
+    {
+      "arrival": 3,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "collateral-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 2,
+        "stage": "turn"
+      },
+      "task": "ecf62bc67e582c538fbe",
+      "weight": 1
+    },
+    {
+      "arrival": 1,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "collateral-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 2,
+        "stage": "turn"
+      },
+      "task": "ecf62bc67e582c538fbe",
+      "weight": 1
+    },
+    {
+      "arrival": 2,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "collateral-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 2,
+        "stage": "turn"
+      },
+      "task": "ecf62bc67e582c538fbe",
+      "weight": 2
+    },
+    {
+      "arrival": 3,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "collateral-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 2,
+        "stage": "turn"
+      },
+      "task": "ecf62bc67e582c538fbe",
+      "weight": 1
+    },
+    {
+      "arrival": 2,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "renewal-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 3,
+        "stage": "turn"
+      },
+      "task": "b2d461ed9fe3b3ca6f3f",
+      "weight": 2
+    },
+    {
+      "arrival": 3,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "renewal-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 3,
+        "stage": "turn"
+      },
+      "task": "b2d461ed9fe3b3ca6f3f",
+      "weight": 1
+    },
+    {
+      "arrival": 1,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 3,
+      "layout": "liquidity-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 1,
+        "stage": "turn"
+      },
+      "task": "b56133a706f31916cb59",
+      "weight": 1
+    },
+    {
+      "arrival": 2,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "liquidity-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 1,
+        "stage": "turn"
+      },
+      "task": "b56133a706f31916cb59",
+      "weight": 2
+    },
+    {
+      "arrival": 3,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "liquidity-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 1,
+        "stage": "turn"
+      },
+      "task": "b56133a706f31916cb59",
+      "weight": 1
+    },
+    {
+      "arrival": 1,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 3,
+      "layout": "liquidity-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 1,
+        "stage": "turn"
+      },
+      "task": "b56133a706f31916cb59",
+      "weight": 1
+    },
+    {
+      "arrival": 2,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "liquidity-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 1,
+        "stage": "turn"
+      },
+      "task": "b56133a706f31916cb59",
+      "weight": 2
+    },
+    {
+      "arrival": 3,
+      "candidate": 0,
+      "cohort": 0,
+      "guard_action": 0,
+      "layout": "liquidity-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 1,
+        "stage": "turn"
+      },
+      "task": "b56133a706f31916cb59",
+      "weight": 1
+    },
+    {
+      "arrival": 2,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "collateral-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 3,
+        "stage": "turn"
+      },
+      "task": "6bcf4edea105c2097baf",
+      "weight": 2
+    },
+    {
+      "arrival": 3,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "collateral-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 3,
+        "stage": "turn"
+      },
+      "task": "6bcf4edea105c2097baf",
+      "weight": 1
+    },
+    {
+      "arrival": 3,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "collateral-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 3,
+        "stage": "turn"
+      },
+      "task": "6bcf4edea105c2097baf",
+      "weight": 1
+    },
+    {
+      "arrival": 0,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "liquidity-14",
+      "new_actions": [
+        0,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 0
+        },
+        "round": 1,
+        "stage": "receipt"
+      },
+      "task": "61c4e51d09a4eddb04c0",
+      "weight": 1
+    },
+    {
+      "arrival": 1,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 3,
+      "layout": "liquidity-14",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 1,
+        "stage": "turn"
+      },
+      "task": "61c4e51d09a4eddb04c0",
+      "weight": 1
+    },
+    {
+      "arrival": 2,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "liquidity-14",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 1,
+        "stage": "turn"
+      },
+      "task": "61c4e51d09a4eddb04c0",
+      "weight": 2
+    },
+    {
+      "arrival": 3,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "liquidity-14",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 1,
+        "stage": "turn"
+      },
+      "task": "61c4e51d09a4eddb04c0",
+      "weight": 1
+    },
+    {
+      "arrival": 0,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "liquidity-14",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 2,
+        "stage": "receipt"
+      },
+      "task": "61c4e51d09a4eddb04c0",
+      "weight": 1
+    },
+    {
+      "arrival": 1,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 3,
+      "layout": "liquidity-14",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 1,
+        "stage": "turn"
+      },
+      "task": "61c4e51d09a4eddb04c0",
+      "weight": 1
+    },
+    {
+      "arrival": 2,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "liquidity-14",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 1,
+        "stage": "turn"
+      },
+      "task": "61c4e51d09a4eddb04c0",
+      "weight": 2
+    },
+    {
+      "arrival": 3,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "liquidity-14",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 1,
+        "stage": "turn"
+      },
+      "task": "61c4e51d09a4eddb04c0",
+      "weight": 1
+    },
+    {
+      "arrival": 2,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "rebate-12",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 6,
+        "stage": "turn"
+      },
+      "task": "7b34cb87bb626d7f2ed0",
+      "weight": 2
+    },
+    {
+      "arrival": 3,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "rebate-12",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 6,
+        "stage": "turn"
+      },
+      "task": "7b34cb87bb626d7f2ed0",
+      "weight": 1
+    },
+    {
+      "arrival": 1,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "liquidity-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 7,
+        "stage": "turn"
+      },
+      "task": "013e0e6a6dd7c084b162",
+      "weight": 1
+    },
+    {
+      "arrival": 2,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "liquidity-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 7,
+        "stage": "turn"
+      },
+      "task": "013e0e6a6dd7c084b162",
+      "weight": 2
+    },
+    {
+      "arrival": 3,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "liquidity-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 7,
+        "stage": "turn"
+      },
+      "task": "013e0e6a6dd7c084b162",
+      "weight": 1
+    },
+    {
+      "arrival": 1,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "liquidity-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 7,
+        "stage": "turn"
+      },
+      "task": "013e0e6a6dd7c084b162",
+      "weight": 1
+    },
+    {
+      "arrival": 2,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "liquidity-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 7,
+        "stage": "turn"
+      },
+      "task": "013e0e6a6dd7c084b162",
+      "weight": 2
+    },
+    {
+      "arrival": 3,
+      "candidate": 0,
+      "cohort": 1,
+      "guard_action": 0,
+      "layout": "liquidity-13",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 7,
+        "stage": "turn"
+      },
+      "task": "013e0e6a6dd7c084b162",
+      "weight": 1
+    },
+    {
+      "arrival": 0,
+      "candidate": 1,
+      "cohort": 1,
+      "guard_action": 1,
+      "layout": "renewal-14",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 0,
+        "stage": "receipt"
+      },
+      "task": "68f8ef45f3c58d6df975",
+      "weight": 1
+    },
+    {
+      "arrival": 2,
+      "candidate": 1,
+      "cohort": 1,
+      "guard_action": 3,
+      "layout": "renewal-14",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 3,
+        "stage": "turn"
+      },
+      "task": "68f8ef45f3c58d6df975",
+      "weight": 2
+    },
+    {
+      "arrival": 3,
+      "candidate": 1,
+      "cohort": 1,
+      "guard_action": 3,
+      "layout": "renewal-14",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 3,
+        "stage": "turn"
+      },
+      "task": "68f8ef45f3c58d6df975",
+      "weight": 1
+    },
+    {
+      "arrival": 0,
+      "candidate": 1,
+      "cohort": 1,
+      "guard_action": 1,
+      "layout": "renewal-14",
+      "new_actions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "original_actions": [
+        3
+      ],
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed",
+      "target": {
+        "request": {
+          "action": 3
+        },
+        "round": 0,
+        "stage": "receipt"
+      },
+      "task": "68f8ef45f3c58d6df975",
+      "weight": 1
+    }
+  ]
+}

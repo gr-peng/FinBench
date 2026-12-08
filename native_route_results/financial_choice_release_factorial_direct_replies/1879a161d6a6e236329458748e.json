@@ -1,0 +1,17 @@
+{
+  "billing_id": "0946373cf087422aba02215d1a5c40ec",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "Let me work through this settlement task carefully.\n\n## Understanding the situation\n\n**Current state:**\n- Cash: unknown starting amount, but action 3 (paid probe) costs a fee\n- Current notice: \"Use entries 104 through 106, inclusive. Ignore earlier and current entries. This is the test",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 493,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "total_tokens": 557
+  }
+}

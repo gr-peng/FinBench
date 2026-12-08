@@ -1,0 +1,548 @@
+{
+  "briefed_minus_full_interaction": {
+    "descriptive_95pct": [
+      12,
+      434
+    ],
+    "layouts": {
+      "collateral-13": 59,
+      "collateral-14": 0,
+      "filing-frontier-25": 0,
+      "filing-frontier-27": 0,
+      "filing-frontier-30": 0,
+      "filing-frontier-32": 0,
+      "liquidity-13": 104,
+      "liquidity-14": 0,
+      "rebate-12": 27,
+      "rebate-13": 0,
+      "renewal-13": 0,
+      "renewal-14": 6
+    },
+    "weighted_delta": 196
+  },
+  "first_changed_trades": [
+    {
+      "arrival": 2,
+      "delegated": 0,
+      "effect": 17,
+      "id": "6bcf4edea105c2097baf",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 3,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 3,
+      "delegated": 0,
+      "effect": 6,
+      "id": "6bcf4edea105c2097baf",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 3,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 3,
+      "delegated": 0,
+      "effect": 19,
+      "id": "6bcf4edea105c2097baf",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 3,
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 0,
+      "delegated": 0,
+      "effect": 6,
+      "id": "61c4e51d09a4eddb04c0",
+      "model": 3,
+      "procurement": "wait-model",
+      "round": 7,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 0,
+      "delegated": 0,
+      "effect": 6,
+      "id": "61c4e51d09a4eddb04c0",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 7,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 1,
+      "delegated": 0,
+      "effect": 6,
+      "id": "61c4e51d09a4eddb04c0",
+      "model": 3,
+      "procurement": "wait-model",
+      "round": 7,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 1,
+      "delegated": 0,
+      "effect": -1,
+      "id": "61c4e51d09a4eddb04c0",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 4,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 2,
+      "delegated": 0,
+      "effect": 5,
+      "id": "61c4e51d09a4eddb04c0",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 1,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 3,
+      "delegated": 0,
+      "effect": 5,
+      "id": "61c4e51d09a4eddb04c0",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 1,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 0,
+      "delegated": 0,
+      "effect": 6,
+      "id": "61c4e51d09a4eddb04c0",
+      "model": 3,
+      "procurement": "wait-model",
+      "round": 2,
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 0,
+      "delegated": 0,
+      "effect": 6,
+      "id": "61c4e51d09a4eddb04c0",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 2,
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 1,
+      "delegated": 0,
+      "effect": 6,
+      "id": "61c4e51d09a4eddb04c0",
+      "model": 3,
+      "procurement": "wait-model",
+      "round": 2,
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 1,
+      "delegated": 0,
+      "effect": -5,
+      "id": "61c4e51d09a4eddb04c0",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 4,
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 2,
+      "delegated": 0,
+      "effect": 6,
+      "id": "61c4e51d09a4eddb04c0",
+      "model": 3,
+      "procurement": "wait-model",
+      "round": 2,
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 2,
+      "delegated": 0,
+      "effect": 5,
+      "id": "61c4e51d09a4eddb04c0",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 1,
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 3,
+      "delegated": 0,
+      "effect": 5,
+      "id": "61c4e51d09a4eddb04c0",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 1,
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 2,
+      "delegated": 0,
+      "effect": 9,
+      "id": "7b34cb87bb626d7f2ed0",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 6,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 3,
+      "delegated": 0,
+      "effect": 9,
+      "id": "7b34cb87bb626d7f2ed0",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 6,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 1,
+      "delegated": 0,
+      "effect": 13,
+      "id": "013e0e6a6dd7c084b162",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 7,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 2,
+      "delegated": 0,
+      "effect": 13,
+      "id": "013e0e6a6dd7c084b162",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 7,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 3,
+      "delegated": 0,
+      "effect": 13,
+      "id": "013e0e6a6dd7c084b162",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 7,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 1,
+      "delegated": 0,
+      "effect": 13,
+      "id": "013e0e6a6dd7c084b162",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 7,
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 2,
+      "delegated": 0,
+      "effect": 13,
+      "id": "013e0e6a6dd7c084b162",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 7,
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 3,
+      "delegated": 0,
+      "effect": 13,
+      "id": "013e0e6a6dd7c084b162",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 7,
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 0,
+      "delegated": 1,
+      "effect": 6,
+      "id": "68f8ef45f3c58d6df975",
+      "model": 3,
+      "procurement": "wait-model",
+      "round": 0,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 0,
+      "delegated": 1,
+      "effect": 6,
+      "id": "68f8ef45f3c58d6df975",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 0,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 2,
+      "delegated": 0,
+      "effect": 2,
+      "id": "68f8ef45f3c58d6df975",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 9,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 3,
+      "delegated": 0,
+      "effect": 2,
+      "id": "68f8ef45f3c58d6df975",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 9,
+      "rounds": [
+        0,
+        1,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 0,
+      "delegated": 1,
+      "effect": 7,
+      "id": "68f8ef45f3c58d6df975",
+      "model": 3,
+      "procurement": "wait-model",
+      "round": 0,
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed"
+    },
+    {
+      "arrival": 0,
+      "delegated": 1,
+      "effect": 7,
+      "id": "68f8ef45f3c58d6df975",
+      "model": 3,
+      "procurement": "early-model",
+      "round": 0,
+      "rounds": [
+        0,
+        2,
+        3
+      ],
+      "scope": "briefed"
+    }
+  ],
+  "source": "413a6ee4e19ca6c71fe3e485aac7882d6a545fddfb40453f712d1d185163b3d6",
+  "summary": {
+    "briefed/delegation_with_early": {
+      "cases": 96,
+      "fees": 0,
+      "mass": 120,
+      "net": 245,
+      "settlement": 245
+    },
+    "briefed/delegation_without_early": {
+      "cases": 96,
+      "fees": 0,
+      "mass": 120,
+      "net": 49,
+      "settlement": 49
+    },
+    "briefed/early_with_delegation": {
+      "cases": 96,
+      "fees": 30,
+      "mass": 120,
+      "net": 233,
+      "settlement": 263
+    },
+    "briefed/early_with_model": {
+      "cases": 96,
+      "fees": 30,
+      "mass": 120,
+      "net": 37,
+      "settlement": 67
+    },
+    "briefed/interaction": {
+      "cases": 96,
+      "fees": 0,
+      "mass": 120,
+      "net": 196,
+      "settlement": 196
+    },
+    "full/delegation_with_early": {
+      "cases": 96,
+      "fees": 0,
+      "mass": 120,
+      "net": 0,
+      "settlement": 0
+    },
+    "full/delegation_without_early": {
+      "cases": 96,
+      "fees": 0,
+      "mass": 120,
+      "net": 0,
+      "settlement": 0
+    },
+    "full/early_with_delegation": {
+      "cases": 96,
+      "fees": 55,
+      "mass": 120,
+      "net": -66,
+      "settlement": -11
+    },
+    "full/early_with_model": {
+      "cases": 96,
+      "fees": 55,
+      "mass": 120,
+      "net": -66,
+      "settlement": -11
+    },
+    "full/interaction": {
+      "cases": 96,
+      "fees": 0,
+      "mass": 120,
+      "net": 0,
+      "settlement": 0
+    }
+  }
+}

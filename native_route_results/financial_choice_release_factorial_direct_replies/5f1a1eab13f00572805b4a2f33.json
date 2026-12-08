@@ -1,0 +1,17 @@
+{
+  "billing_id": "30c3b08ab6e149fd86f5291b2ad218b6",
+  "finish_reason": "length",
+  "model": "DeepSeek-V4.1-Flash",
+  "text": "I\u2019ll evaluate the available tool request under the stated settlement rules and choose the one that maximizes expected net earnings.\n\n## Step 1 \u2014 Interpret the current state\n\n- **Cash:** Not explicitly shown, but action 3 has a fee and is only useful if affordable.\n- **Current notice:**  \n  > \u201c",
+  "usage": {
+    "completion_tokens": 64,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 492,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "total_tokens": 556
+  }
+}
